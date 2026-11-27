@@ -2,7 +2,7 @@
 
 <img src="media/thumbnail.jpg" alt="Aurora Courier thumbnail" width="100%">
 
-<img src="media/logo.png" alt="473 styles emblem" width="110">
+<img src="media/claude-mark.png" alt="Claude" width="64">
 
 # Aurora Courier
 
