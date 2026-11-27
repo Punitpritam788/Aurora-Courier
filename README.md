@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://punitpritam788.github.io/Aurora-Courier/"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-free%20in%20your%20browser-ffd166?style=for-the-badge&labelColor=0b0620" alt="Play now"></a>
-<a href="media/Aurora_Courier_Trailer.mp4"><img src="https://img.shields.io/badge/%F0%9F%8E%AC%20TRAILER-38%20seconds-c05cff?style=for-the-badge&labelColor=0b0620" alt="Trailer"></a>
+<a href="media/Aurora_Courier_Trailer.mp4"><img src="https://img.shields.io/badge/%F0%9F%8E%AC%20TRAILER-36%20seconds-c05cff?style=for-the-badge&labelColor=0b0620" alt="Trailer"></a>
 <a href="#-all-473-art-styles"><img src="https://img.shields.io/badge/%F0%9F%8E%A8%20GALLERY-473%20styles-3ee6c0?style=for-the-badge&labelColor=0b0620" alt="Gallery"></a>
 
 <br>
@@ -27,7 +27,7 @@
 
 <a href="media/Aurora_Courier_Trailer.mp4"><img src="media/trailer-preview.gif" alt="Aurora Courier trailer preview (click for the full video)" width="640"></a><br>
 
-<sub>Click the preview to watch the full 38-second trailer.</sub>
+<sub>Click the preview to watch the full 36-second trailer.</sub>
 
 </div>
 
