@@ -2,7 +2,9 @@
 
 <img src="media/thumbnail.jpg" alt="Aurora Courier thumbnail" width="100%">
 
-# 🏮 Aurora Courier
+<img src="media/logo.png" alt="473 styles emblem" width="110">
+
+# Aurora Courier
 
 ### Carry glowing lanterns across the northern sky.
 *Fly through gold ring portals into 473 different art dimensions - in your browser, free, no install.*
