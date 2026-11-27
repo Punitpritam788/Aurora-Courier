@@ -1,8 +1,0 @@
-{
-  "appId": "com.auroracourier.game",
-  "appName": "Aurora Courier",
-  "webDir": "www",
-  "backgroundColor": "#0b0620",
-  "android": { "allowMixedContent": false },
-  "ios": { "contentInset": "never" }
-}
