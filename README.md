@@ -1,9 +1,11 @@
 <div align="center">
 
+<img src="media/thumbnail.jpg" alt="Aurora Courier thumbnail" width="100%">
+
 # 🏮 Aurora Courier
 
 ### Carry glowing lanterns across the northern sky.
-*Fly through gold ring portals into 473 different art dimensions — in your browser, free, no install.*
+*Fly through gold ring portals into 473 different art dimensions - in your browser, free, no install.*
 
 ![Built by Claude Sonnet 5.5](https://img.shields.io/badge/Built%20entirely%20by-Claude%20Sonnet%205.5-d97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
@@ -28,17 +30,17 @@
 
 ## About
 
-**Aurora Courier** is a calm-but-thrilling endless space-flyer. You are a small courier ship carrying glowing lanterns through the northern lights to a mountain village before dawn. Every **gold ring** you fly through is a portal: the entire world — sky, rocks, lights, even the music — snaps into a brand-new art style. Pixel art, woodblock prints, neon wireframes, oil paintings, paper lanterns, folk art, synthwave… **473 styles** in total.
+**Aurora Courier** is a calm-but-thrilling endless space-flyer. You are a small courier ship carrying glowing lanterns through the northern lights to a mountain village before dawn. Every **gold ring** you fly through is a portal: the entire world - sky, rocks, lights, even the music - snaps into a brand-new art style. Pixel art, woodblock prints, neon wireframes, oil paintings, paper lanterns, folk art, synthwave… **473 styles** in total.
 
 Everything is a single HTML file. No build step, no assets to download, no account.
 
-**Repository description (About):** Carry glowing lanterns across the northern sky — fly through ring portals into 473 art styles. A browser 3D space-flyer in one HTML file, built entirely by Claude Sonnet 5.5.
+**Repository description (About):** Carry glowing lanterns across the northern sky - fly through ring portals into 473 art styles. A browser 3D space-flyer in one HTML file, built entirely by Claude Sonnet 5.5.
 
 **Topics:** `game` `browser-game` `html5-game` `webgl` `threejs` `space-flyer` `endless-runner` `arcade` `generative-art` `procedural-audio` `art-styles` `single-file` `ai-generated` `claude`
 
 **Tags:** `game` · `browser-game` · `html5-game` · `webgl` · `threejs` · `3d` · `space-flyer` · `endless-runner` · `arcade` · `generative-art` · `procedural-audio` · `art-styles` · `single-file` · `mobile-friendly` · `gamepad` · `indie` · `ai-generated` · `claude`
 
-> 🤖 **This entire project — the game, all 473 art styles, the procedural music and sound, the cutscenes, the loading screen, the trailer and this README — was built by Claude Sonnet 5.5.**
+> 🤖 **This entire project - the game, all 473 art styles, the procedural music and sound, the cutscenes, the loading screen, the trailer and this README - was built by Claude Sonnet 5.5.**
 
 ---
 
@@ -50,15 +52,15 @@ The trailer was filmed frame-by-frame from the real game (not mocked up): slow-m
 
 ## ✨ Features
 
-- 🎨 **473 art styles** – each one changes the sky, geometry, lighting, palette, post-processing and music. [Gallery →](#-all-473-art-styles)
-- 🌀 **Ring portals** – fly through gold rings to jump to a new dimension, earn a bonus and heal.
-- 📖 **Story mode** – a 2,500 m journey to the mountain village, with an opening cutscene, a mid-way scene, a gate cutscene and multiple endings.
-- ♾️ **Endless mode** – fly as far as you can; every ring opens another dimension.
-- 🎵 **Procedural music & sound** – generated live in the browser and re-tuned for every style, no audio files.
-- 🎬 **Cinematic cutscenes** – camera-directed intro, gate, halfway and ending scenes.
-- 🚀 **Cool loading screen** – animated aurora, parallax mountains and a lantern that fills as the game loads.
-- 📱 **Every device** – mouse, touch, keyboard, gamepad; adaptive resolution and quality for phones and low-end laptops.
-- 📦 **One file** – `index.html` is the whole game.
+- 🎨 **473 art styles** - each one changes the sky, geometry, lighting, palette, post-processing and music. [Gallery →](#-all-473-art-styles)
+- 🌀 **Ring portals** - fly through gold rings to jump to a new dimension, earn a bonus and heal.
+- 📖 **Story mode** - a 2,500 m journey to the mountain village, with an opening cutscene, a mid-way scene, a gate cutscene and multiple endings.
+- ♾️ **Endless mode** - fly as far as you can; every ring opens another dimension.
+- 🎵 **Procedural music & sound** - generated live in the browser and re-tuned for every style, no audio files.
+- 🎬 **Cinematic cutscenes** - camera-directed intro, gate, halfway and ending scenes.
+- 🚀 **Cool loading screen** - animated aurora, parallax mountains and a lantern that fills as the game loads.
+- 📱 **Every device** - mouse, touch, keyboard, gamepad; adaptive resolution and quality for phones and low-end laptops.
+- 📦 **One file** - `index.html` is the whole game.
 
 <p align="center">
   <img src="media/shot3.jpg" width="32%"> <img src="media/shot5.jpg" width="32%"> <img src="media/shot6.jpg" width="32%">
@@ -242,7 +244,7 @@ Every gold ring portal changes the world into one of these:
 Every gold ring flips the whole world into one of these. Each image is a real in-game capture of that style (ship, rocks, a ring and orbs).
 
 <details open>
-<summary><b>Styles 1–48</b></summary>
+<summary><b>Styles 1-48</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/001.jpg" width="100%"><br><sub><b>1. Pixel Art</b></sub></td><td align="center" width="25%"><img src="media/styles/002.jpg" width="100%"><br><sub><b>2. Retro Game 3D (PS2)</b></sub></td><td align="center" width="25%"><img src="media/styles/003.jpg" width="100%"><br><sub><b>3. 3D CGI (Cinematic Render)</b></sub></td><td align="center" width="25%"><img src="media/styles/004.jpg" width="100%"><br><sub><b>4. Toy Bricks (Lego-style)</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/005.jpg" width="100%"><br><sub><b>5. Low Poly (Low Poly / Cubism / Isometric)</b></sub></td><td align="center" width="25%"><img src="media/styles/006.jpg" width="100%"><br><sub><b>6. Voxel</b></sub></td><td align="center" width="25%"><img src="media/styles/007.jpg" width="100%"><br><sub><b>7. Game Boy</b></sub></td><td align="center" width="25%"><img src="media/styles/008.jpg" width="100%"><br><sub><b>8. VHS Glitch</b></sub></td></tr></table>
@@ -260,7 +262,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 49–96</b></summary>
+<summary><b>Styles 49-96</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/049.jpg" width="100%"><br><sub><b>49. Stained Glass</b></sub></td><td align="center" width="25%"><img src="media/styles/050.jpg" width="100%"><br><sub><b>50. Blueprint</b></sub></td><td align="center" width="25%"><img src="media/styles/051.jpg" width="100%"><br><sub><b>51. Crayon Doodle</b></sub></td><td align="center" width="25%"><img src="media/styles/052.jpg" width="100%"><br><sub><b>52. Painterly Swirl</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/053.jpg" width="100%"><br><sub><b>53. Origami Fold</b></sub></td><td align="center" width="25%"><img src="media/styles/054.jpg" width="100%"><br><sub><b>54. Delft Porcelain</b></sub></td><td align="center" width="25%"><img src="media/styles/055.jpg" width="100%"><br><sub><b>55. Indigo Stitch &amp; Block Print (Sashiko / Ajrakh)</b></sub></td><td align="center" width="25%"><img src="media/styles/056.jpg" width="100%"><br><sub><b>56. Gouache (Storybook / Kangra Miniature)</b></sub></td></tr></table>
@@ -278,7 +280,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 97–144</b></summary>
+<summary><b>Styles 97-144</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/097.jpg" width="100%"><br><sub><b>97. Pichwai Lotus (Rajasthan)</b></sub></td><td align="center" width="25%"><img src="media/styles/098.jpg" width="100%"><br><sub><b>98. Thangka (Ladakh, Sikkim)</b></sub></td><td align="center" width="25%"><img src="media/styles/099.jpg" width="100%"><br><sub><b>99. Phulkari (Punjab)</b></sub></td><td align="center" width="25%"><img src="media/styles/100.jpg" width="100%"><br><sub><b>100. Bandhani (Gujarat, Rajasthan)</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/101.jpg" width="100%"><br><sub><b>101. Cave Painting (Lascaux)</b></sub></td><td align="center" width="25%"><img src="media/styles/102.jpg" width="100%"><br><sub><b>102. Heraldry</b></sub></td><td align="center" width="25%"><img src="media/styles/103.jpg" width="100%"><br><sub><b>103. Millefleur Tapestry</b></sub></td><td align="center" width="25%"><img src="media/styles/104.jpg" width="100%"><br><sub><b>104. Kamon Crest</b></sub></td></tr></table>
@@ -296,7 +298,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 145–192</b></summary>
+<summary><b>Styles 145-192</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/145.jpg" width="100%"><br><sub><b>145. Stop-Motion Felt Puppet (10 fps)</b></sub></td><td align="center" width="25%"><img src="media/styles/146.jpg" width="100%"><br><sub><b>146. Hand-Drawn Cartoon (On Twos, 12 fps)</b></sub></td><td align="center" width="25%"><img src="media/styles/147.jpg" width="100%"><br><sub><b>147. Rotoscope Line Boil</b></sub></td><td align="center" width="25%"><img src="media/styles/148.jpg" width="100%"><br><sub><b>148. Cutout Animation (Jointed Paper, 12 fps)</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/149.jpg" width="100%"><br><sub><b>149. Whiteboard Marker Doodle</b></sub></td><td align="center" width="25%"><img src="media/styles/150.jpg" width="100%"><br><sub><b>150. Motion Graphics Gradient Flat</b></sub></td><td align="center" width="25%"><img src="media/styles/151.jpg" width="100%"><br><sub><b>151. Sand Animation (Backlit)</b></sub></td><td align="center" width="25%"><img src="media/styles/152.jpg" width="100%"><br><sub><b>152. Rough Sketch Digital (Scribble Lines)</b></sub></td></tr></table>
@@ -314,7 +316,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 193–240</b></summary>
+<summary><b>Styles 193-240</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/193.jpg" width="100%"><br><sub><b>193. Flexible Brass Fish</b></sub></td><td align="center" width="25%"><img src="media/styles/194.jpg" width="100%"><br><sub><b>194. Ganjapa Round Cards</b></sub></td><td align="center" width="25%"><img src="media/styles/195.jpg" width="100%"><br><sub><b>195. Rice-Paste Floor Art (Jhoti / Muruja / Kolam / Rangoli)</b></sub></td><td align="center" width="25%"><img src="media/styles/196.jpg" width="100%"><br><sub><b>196. Sand &amp; Grass Weave</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/197.jpg" width="100%"><br><sub><b>197. Stone Carving (Konark / Kalinga / Nilgiri)</b></sub></td><td align="center" width="25%"><img src="media/styles/198.jpg" width="100%"><br><sub><b>198. Wood &amp; Horn Carving</b></sub></td><td align="center" width="25%"><img src="media/styles/199.jpg" width="100%"><br><sub><b>199. Lacquer &amp; Wooden Toys</b></sub></td><td align="center" width="25%"><img src="media/styles/200.jpg" width="100%"><br><sub><b>200. Papier-Mache Mask</b></sub></td></tr></table>
@@ -332,7 +334,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 241–288</b></summary>
+<summary><b>Styles 241-288</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/241.jpg" width="100%"><br><sub><b>241. Swirl Whirlpool</b></sub></td><td align="center" width="25%"><img src="media/styles/242.jpg" width="100%"><br><sub><b>242. Glowing Particle Grid</b></sub></td><td align="center" width="25%"><img src="media/styles/243.jpg" width="100%"><br><sub><b>243. Signal Rot Failing Scan</b></sub></td><td align="center" width="25%"><img src="media/styles/244.jpg" width="100%"><br><sub><b>244. Sobel Edge Trace</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/245.jpg" width="100%"><br><sub><b>245. Neon Edge Trace</b></sub></td><td align="center" width="25%"><img src="media/styles/246.jpg" width="100%"><br><sub><b>246. Pen Plotter Hatch</b></sub></td><td align="center" width="25%"><img src="media/styles/247.jpg" width="100%"><br><sub><b>247. Plotter Spiral Line</b></sub></td><td align="center" width="25%"><img src="media/styles/248.jpg" width="100%"><br><sub><b>248. Squiggle Scanline Plot</b></sub></td></tr></table>
@@ -350,7 +352,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 289–336</b></summary>
+<summary><b>Styles 289-336</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/289.jpg" width="100%"><br><sub><b>289. Dark Keynote Stage</b></sub></td><td align="center" width="25%"><img src="media/styles/290.jpg" width="100%"><br><sub><b>290. Game Show Stage</b></sub></td><td align="center" width="25%"><img src="media/styles/291.jpg" width="100%"><br><sub><b>291. Visual Investigation Corkboard</b></sub></td><td align="center" width="25%"><img src="media/styles/292.jpg" width="100%"><br><sub><b>292. Halftone Dossier</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/293.jpg" width="100%"><br><sub><b>293. Hardcore Info Diagram</b></sub></td><td align="center" width="25%"><img src="media/styles/294.jpg" width="100%"><br><sub><b>294. Comic History Panel</b></sub></td><td align="center" width="25%"><img src="media/styles/295.jpg" width="100%"><br><sub><b>295. News Ticker Package</b></sub></td><td align="center" width="25%"><img src="media/styles/296.jpg" width="100%"><br><sub><b>296. Briefing Board Slides</b></sub></td></tr></table>
@@ -368,7 +370,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 337–384</b></summary>
+<summary><b>Styles 337-384</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/337.jpg" width="100%"><br><sub><b>337. Color Field Rothko</b></sub></td><td align="center" width="25%"><img src="media/styles/338.jpg" width="100%"><br><sub><b>338. Pollock Drip Action</b></sub></td><td align="center" width="25%"><img src="media/styles/339.jpg" width="100%"><br><sub><b>339. Neoclassical Marble</b></sub></td><td align="center" width="25%"><img src="media/styles/340.jpg" width="100%"><br><sub><b>340. Renaissance Sfumato</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/341.jpg" width="100%"><br><sub><b>341. Art Brut Outsider</b></sub></td><td align="center" width="25%"><img src="media/styles/342.jpg" width="100%"><br><sub><b>342. Googie Space Age</b></sub></td><td align="center" width="25%"><img src="media/styles/343.jpg" width="100%"><br><sub><b>343. Afrofuturist Gold</b></sub></td><td align="center" width="25%"><img src="media/styles/344.jpg" width="100%"><br><sub><b>344. Zentangle Ink Patterns</b></sub></td></tr></table>
@@ -386,7 +388,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 385–432</b></summary>
+<summary><b>Styles 385-432</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/385.jpg" width="100%"><br><sub><b>385. Shipibo Kené Labyrinth</b></sub></td><td align="center" width="25%"><img src="media/styles/386.jpg" width="100%"><br><sub><b>386. Inca Precision Stonework</b></sub></td><td align="center" width="25%"><img src="media/styles/387.jpg" width="100%"><br><sub><b>387. Gzhel Blue-White Ceramic</b></sub></td><td align="center" width="25%"><img src="media/styles/388.jpg" width="100%"><br><sub><b>388. Pysanky Wax-Resist Eggs</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/389.jpg" width="100%"><br><sub><b>389. Pennsylvania Dutch Hex Signs</b></sub></td><td align="center" width="25%"><img src="media/styles/390.jpg" width="100%"><br><sub><b>390. Rosemaling Folk Painting</b></sub></td><td align="center" width="25%"><img src="media/styles/391.jpg" width="100%"><br><sub><b>391. Viking Runestone Knotwork</b></sub></td><td align="center" width="25%"><img src="media/styles/392.jpg" width="100%"><br><sub><b>392. Cel-Shaded Anime Open World</b></sub></td></tr></table>
@@ -404,7 +406,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 </details>
 
 <details>
-<summary><b>Styles 433–473</b></summary>
+<summary><b>Styles 433-473</b></summary>
 
 <table><tr><td align="center" width="25%"><img src="media/styles/433.jpg" width="100%"><br><sub><b>433. Botanical Plate</b></sub></td><td align="center" width="25%"><img src="media/styles/434.jpg" width="100%"><br><sub><b>434. Entomology Drawer</b></sub></td><td align="center" width="25%"><img src="media/styles/435.jpg" width="100%"><br><sub><b>435. Patent Drawing</b></sub></td><td align="center" width="25%"><img src="media/styles/436.jpg" width="100%"><br><sub><b>436. Technical Manual Isometric</b></sub></td></tr></table>
 <table><tr><td align="center" width="25%"><img src="media/styles/437.jpg" width="100%"><br><sub><b>437. Flat-Pack Instruction Manual</b></sub></td><td align="center" width="25%"><img src="media/styles/438.jpg" width="100%"><br><sub><b>438. Punch Card Mainframe</b></sub></td><td align="center" width="25%"><img src="media/styles/439.jpg" width="100%"><br><sub><b>439. Amiga Workbench Four-Colour</b></sub></td><td align="center" width="25%"><img src="media/styles/440.jpg" width="100%"><br><sub><b>440. Commodore 64 Palette</b></sub></td></tr></table>
@@ -435,7 +437,7 @@ Every gold ring flips the whole world into one of these. Each image is a real in
 
 | Mode | What happens |
 |---|---|
-| **Story (2,500 m)** | Reach the village for the **Dawn Delivery** ending — or **Flawless Dawn** if you finish without a single hit. Lose all your lanterns and you get **Lost in the Dark**. |
+| **Story (2,500 m)** | Reach the village for the **Dawn Delivery** ending - or **Flawless Dawn** if you finish without a single hit. Lose all your lanterns and you get **Lost in the Dark**. |
 | **Endless Road** | No finish line. When the lanterns finally go out you get the Endless Road ending, summarising distance and dimensions crossed. |
 
 <p align="center">
@@ -459,14 +461,85 @@ cd Aurora-Courier
 
 | Layer | What it uses |
 |---|---|
-| **3D rendering** | [three.js](https://threejs.org/) r128 on WebGL — low-poly meshes, fog, per-style lighting and materials |
+| **3D rendering** | [three.js](https://threejs.org/) r128 on WebGL - low-poly meshes, fog, per-style lighting and materials |
 | **Post-processing** | Render-to-texture pass for pixelation, palette and outline looks, plus an adaptive-resolution controller |
-| **Audio** | Web Audio API — every note, drum and effect is synthesised live (oscillators, noise, filters); **zero audio files** |
+| **Audio** | Web Audio API - every note, drum and effect is synthesised live (oscillators, noise, filters); **zero audio files** |
 | **Game code** | Plain vanilla JavaScript in one self-contained HTML file, no framework, no bundler |
 | **UI / HUD** | HTML + CSS overlays, canvas-drawn loading screen, CSS-animated cutscene captions |
 | **Input** | Pointer events (mouse + touch), keyboard, Gamepad API |
 | **Storage** | `localStorage` for best scores and the endings you have unlocked |
 | **Trailer** | Frame-exact capture of the real game in a headless browser, encoded to video, with a hand-built soundtrack and sound effects |
+
+## 🏗️ HTML architecture
+
+The whole game is **one HTML file (`index.html`, about 1,370 lines)**. It has no build step: the browser reads it top to bottom and the game starts. This is how the file is organised, in the order the browser meets each part.
+
+```
+index.html
+├── <head>  meta tags, title, one <style> block (all CSS)
+├── <body>
+│   ├── #ld            loading screen (canvas + progress text)
+│   ├── <script> #1    loading-screen script (runs first, before three.js)
+│   ├── HUD layer      #hud, #btns, #bar, #note, #fl (flash), #lb1/#lb2 (letterbox bars)
+│   ├── Cutscene UI    #cs (skip / mute), #cap (caption)
+│   ├── #ov / #card    menu + game-over card, mode buttons, style picker button, hint text
+│   ├── #pk            art-style picker panel (search, groups, recent)
+│   ├── <script src>   three.js r128 from a CDN
+│   └── <script> #2    the game itself, wrapped in one IIFE
+```
+
+### 1. Styles (CSS)
+One `<style>` block handles the HUD, the menu card, the picker panel, the loading screen, captions and letterbox bars. Colours come from CSS variables (`--hud` and others) that `applyStyle()` rewrites for every art style, so the interface itself changes colour with the world: it flips to dark text on bright styles and light text on dark ones. Layout passes at the bottom add safe-area padding for phones, larger tap targets, wrapping for long style names and bigger desktop sizing. Motion is kept gentle: elements land by decelerating, nothing grows from zero.
+
+### 2. Loading screen (script #1)
+A small script that runs before three.js is downloaded. It draws a canvas scene (aurora, parallax mountains, a lantern that fills with the load), exposes `window.__ld(percent, text)` for progress and `window.__ldFail(message)` for errors, and the three.js `<script>` tag calls them from its `onload` and `onerror` attributes. After the engine arrives, the game warms up shaders and measures speed, then the screen fades out.
+
+### 3. The game script (script #2)
+Everything is inside one `(function(){'use strict'; ... })()` so no globals leak. It is split into clearly labelled sections:
+
+| Section | What lives there |
+|---|---|
+| **Utilities** | `$()` for `getElementById`, a `store` wrapper over `localStorage` with an in-memory fallback if storage is blocked, touch/mobile detection |
+| **Audio (procedural)** | `initAudio`, `tone`, and a small music engine (`music`, `mSched`, `mTick`, `musicShift`, `stopMusic`). Themes are chosen by `themeFor(style)`: the style's group picks a scale, tempo and sound, and a hash of the style id picks the root note, tempo variation, lead pattern and rhythm, so every style sounds different. Music crossfades on each portal |
+| **Renderer and scene** | `THREE.WebGLRenderer` (antialiasing off on mobile), a perspective camera, exponential fog, a vertex-coloured sky sphere, 700 stars, hemisphere + directional + point lights, aurora ribbons, the ship mesh |
+| **Object pools** | 22 rocks, 34 orbs, 4 rings, 240 particles and 260 dust streaks are created once and reused. `free(pool)` finds an unused one and `place()` / `spawnRow()` activate it, so there is no garbage-collection stutter |
+| **Game state** | one small object `S` holds mode state, score, distance, hearts, combo, speed, invulnerability, shake, target and current position. `GOAL = 2500` is the Story distance. Best score and unlocked endings come from `store` |
+| **Update loop** | `update(dt)` steers, moves the pools toward the camera, runs collisions, spawns rows, advances sectors and cutscenes. `hit()` costs a heart, adds screen shake, a short freeze and a camera roll |
+| **Storyteller** | data-driven shot lists in `CUTS`. `playCut`, `setShot`, `camCut`, `endCut`, `skipCut` and `resumeFly` drive the camera and captions for the intro, gate, halfway and ending scenes |
+| **Art styles** | the big data section, see below |
+| **Post-processing** | `ensurePost`, `mkRT`, `resizeRT`, `renderDz`: scene is drawn to a render target, then a full-screen pass applies pixelation, 8x8 Bayer dithering, palette mapping, halftone dots, hatching and gradient maps |
+| **Style picker** | `buildPicker`, `fillGroup`, `togGroup`, `doFilter`, `openPick`, `closePick`, `rememberPick`, `renderRecent`: a searchable, grouped list with a recently-used row (last 8) |
+| **Quality control** | `qApply` sets the pixel ratio from the style and device, and `adaptQ` raises or lowers resolution from measured frame time |
+| **Main loop** | `loop(now)` runs on `requestAnimationFrame`, clamps `dt` to 50 ms, calls `update`, applies per-style frame-rate and camera-jitter effects, then renders |
+
+### 4. The style system
+All styles live in the `ST` array. One entry is a plain object, for example:
+
+```js
+{ id:'glow', n:'Glow Sketch', t:'wire', add:1, px:1,
+  top:0x02020a, bot:0x0b0620, fog:0x05030f, fd:.006, au:0xff3df2,
+  d:0x8ffcff, c:{ h:0x66ffff, a:0xff3df2, r:0x8a6cff, o:0x3dffb0, g:0xffe14d, p:0xff8a3d } }
+```
+
+`n` is the name, `t` the render type (`std`, `wire`, ...), `top`/`bot` the sky gradient, `fog`/`fd` fog colour and density, `au` aurora colour, `px` pixel size, and `c` the colours of each object role (hull, accent, rock, orb, gold ring, particles). Optional fields add behaviour: `fx` (fire, water, flow, stencil, splat, matcap), `fps` (stop-motion and "on twos" looks), `jit` (hand-drawn wobble), textures and dithering.
+
+The array is built in stages, all labelled in the file: a first set of base styles, then generated families (Odisha folk art from a compact table, trending animation looks, art movements and world folk, history and computer looks, extra looks), then a pass that assigns patterns and dithering to styles that were only recolours, and finally a **merge step** that folds look-alikes together so every remaining style is clearly different. The result is **473 styles**.
+
+`applyStyle(id)` is the single entry point. It sets the scene background, fog and lights, rebuilds the materials for every role with `mk()` / `fxApply()`, updates the CSS variables, swaps the star layers, restarts the music theme and shows the style name. `dimJump()` (called when you pass a ring) picks the next style, flashes the screen, pops a toast and calls `musicShift()`.
+
+### 5. Data flow in one frame
+1. `requestAnimationFrame` calls `loop(now)`.
+2. Input handlers (pointer, keyboard, gamepad) have already written a target position into `S`.
+3. `update(dt)` eases the ship to the target, moves rocks, orbs and rings, checks collisions, spawns new rows and advances the story.
+4. Particles and dust update, the HUD text is refreshed.
+5. The renderer draws the scene (through the post pass if the style needs one).
+6. `adaptQ` looks at the frame time and adjusts resolution for the next frame.
+
+### 6. Input
+Pointer events cover mouse and touch (drag anywhere to steer), keyboard handles arrows and WASD plus `P` pause and `M` mute, and the Gamepad API reads the left stick. Taking any input flips the hint text between touch and desktop wording.
+
+### 7. Persistence and safety
+`store` keeps `best`, `bestE`, `ends` (unlocked endings), `style` and `recent` under the `aurora:v1:` prefix. Every storage call is wrapped in `try/catch`, so private windows and blocked storage still work. If WebGL or the three.js CDN fails, the menu card shows a clear message and a Reload button instead of a blank page.
 
 ## 🛠️ How it was built
 
@@ -483,9 +556,9 @@ The brief was a calm, beautiful endless flyer: *carry glowing lanterns across th
 
 ### 3. The 473 art styles
 - Every style is **data, not code**: a compact definition with sky colours, fog density, light colours, object palette, render mode (solid, wireframe, additive glow, flat shaded…), pixel size, and a music scale and tempo.
-- A handful of hand-tuned base looks (pixel art, chalkboard, glow sketch, retro 3D…) were written first, then grouped into families — art movements, world folk and print traditions, game and screen looks, materials and crafts — and expanded with generator functions to reach **473 distinct styles**.
+- A handful of hand-tuned base looks (pixel art, chalkboard, glow sketch, retro 3D…) were written first, then grouped into families - art movements, world folk and print traditions, game and screen looks, materials and crafts - and expanded with generator functions to reach **473 distinct styles**.
 - `applyStyle()` swaps all of it in one call: scene background, fog, lights, material set, post-processing, and the music. A ring pass picks the next style, so no two flights are the same.
-- A test pass loaded **every style**, applied it, ran frames, and checked for errors — the final build audited with **0 errors**.
+- A test pass loaded **every style**, applied it, ran frames, and checked for errors - the final build audited with **0 errors**.
 
 ### 4. Procedural music and sound
 - Instead of audio files, a tiny synth builds music from the style's scale and BPM: pads, bass, plucked arpeggios and a soft beat.
@@ -523,7 +596,7 @@ All 473 gallery images were captured automatically from the running game, one pe
 
 ## 📜 License
 
-MIT — see [LICENSE](LICENSE). three.js is loaded from a CDN under its own MIT license.
+MIT - see [LICENSE](LICENSE). three.js is loaded from a CDN under its own MIT license.
 
 <div align="center">
 
