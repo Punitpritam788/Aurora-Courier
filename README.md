@@ -60,7 +60,8 @@ The trailer was filmed frame-by-frame from the real game (not mocked up): slow-m
 - 🎬 **Cinematic cutscenes** - camera-directed intro, gate, halfway and ending scenes.
 - 🚀 **Cool loading screen** - animated aurora, parallax mountains and a lantern that fills as the game loads.
 - 📱 **Every device** - mouse, touch, keyboard, gamepad; adaptive resolution and quality for phones and low-end laptops.
-- 📦 **One file** - `index.html` is the whole game.
+- 📦 **Tiny and portable** - the whole game is one HTML file (plus the bundled 3D engine for offline play).
+- 📲 **Installable** - works as a PWA on Android, iPhone and desktop, with ready-to-build Android, Windows, macOS, Linux and iOS app wrappers.
 
 <p align="center">
   <img src="media/shot3.jpg" width="32%"> <img src="media/shot5.jpg" width="32%"> <img src="media/shot6.jpg" width="32%">
@@ -444,18 +445,81 @@ Every gold ring flips the whole world into one of these. Each image is a real in
   <img src="media/cut_intro_3.png" width="32%"> <img src="media/cut_flawless_1.png" width="32%"> <img src="media/cut_endless_1.png" width="32%">
 </p>
 
-## 🚀 Run it
+## ⬇️ Download and install
 
-**Online:** enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root) and open
-`https://punitpritam788.github.io/Aurora-Courier/`
+Pick the way that suits you. All of them are free.
 
-**Locally:** download `index.html` and double-click it. That's it. (An internet connection is needed once per session to load the 3D engine from a CDN.)
+### Option A: play instantly in your browser (nothing to download)
+1. Open **https://punitpritam788.github.io/Aurora-Courier/** (the repo owner must first turn on GitHub Pages: *Settings → Pages → Deploy from branch → `main` / root*).
+2. Click the screen to start. Works in current Chrome, Edge, Firefox and Safari on phones and computers.
+
+### Option B: download the game and play offline
+1. On this page click the green **Code** button, then **Download ZIP**.
+2. Unzip the folder anywhere.
+3. Double-click **`index.html`**. It opens in your browser and works offline, because the 3D engine is included in `lib/`.
+
+Prefer a single file? Download only **`Aurora_Courier.html`**. It also runs by double-clicking, but it loads the 3D engine from the internet, so you need a connection the first time.
+
+With git:
 
 ```bash
 git clone https://github.com/Punitpritam788/Aurora-Courier.git
 cd Aurora-Courier
-# open index.html in any modern browser
+# open index.html in your browser
 ```
+
+If you want to serve it locally (needed to try the install button):
+
+```bash
+python3 -m http.server 8080      # then open http://localhost:8080
+```
+
+### Option C: install it like an app (PWA, no store needed)
+Open the Pages link above and install it:
+
+| Device | How |
+|---|---|
+| **Android (Chrome)** | Menu (three dots) → **Install app** or **Add to Home screen** |
+| **iPhone / iPad (Safari)** | Share button → **Add to Home Screen** |
+| **Windows / macOS / Linux (Chrome or Edge)** | Click the install icon at the right of the address bar → **Install** |
+
+After the first visit the game is cached and works offline.
+
+### Option D: real app packages (Android APK, Windows, macOS, Linux, iOS)
+The repo contains everything needed to build native packages, and a GitHub Actions workflow that builds them for you in the cloud:
+
+1. Open the **Actions** tab → **Build apps** → **Run workflow**. (Or push a tag such as `v1.0.0` to also publish a Release with the files attached.)
+2. When it finishes, open the run and download the files under **Artifacts**.
+
+| You get | File | How to install |
+|---|---|---|
+| **Android** | `AuroraCourier-android.apk` | Copy to the phone, open it, allow "Install unknown apps" when asked |
+| **Windows** | `.exe` installer and portable `.exe` | Run it. If Windows SmartScreen warns, choose *More info → Run anyway* (the app is not code-signed) |
+| **macOS** | `.dmg` and `.zip` | Drag to Applications. On first launch right-click → **Open** (the app is not notarised) |
+| **Linux** | `.AppImage` and `.deb` | `chmod +x *.AppImage && ./*.AppImage`, or `sudo apt install ./*.deb` |
+| **iOS** | `AuroraCourier-ios-simulator.zip` | Runs in the Xcode iOS Simulator only (see the note below) |
+
+**Build on your own computer instead**
+
+```bash
+# Desktop app (needs Node.js 18+)
+cd desktop && npm install
+npm start               # run it
+npm run dist            # make an installer for your current system
+
+# Android (needs Node.js, Java 17 and Android Studio / Android SDK)
+cd mobile && npm install
+npm run android:apk     # APK appears in mobile/android/app/build/outputs/apk/debug/
+
+# iOS (needs a Mac with Xcode)
+cd mobile && npm install && npm run add:ios
+npx cap open ios        # then press Run in Xcode
+```
+
+**Important notes (please read)**
+- **iOS:** a real iPhone build can only be created on a Mac with Xcode and must be signed with an Apple Developer account (paid). That cannot be done from this repo alone, so the workflow only produces a Simulator build. Without an account, iPhone users should use **Option C** (Add to Home Screen).
+- **Play Store / App Store:** publishing needs developer accounts, your own signing key, and store listings. The APK from the workflow is a *debug* build, good for installing directly but not for the Play Store.
+- **Status:** the browser version, the offline/PWA version and the desktop app were tested here (the desktop app was launched and loaded all 473 styles). The Android and iOS builds and the cloud workflow are written but **have not been run yet**, so the first run may need small fixes. If it fails, open the failed step in the Actions log and ask Claude to fix it with the error text.
 
 ## 🧱 Technology
 
@@ -469,6 +533,23 @@ cd Aurora-Courier
 | **Input** | Pointer events (mouse + touch), keyboard, Gamepad API |
 | **Storage** | `localStorage` for best scores and the endings you have unlocked |
 | **Trailer** | Frame-exact capture of the real game in a headless browser, encoded to video, with a hand-built soundtrack and sound effects |
+
+## 🤖 How this was made on the free plan
+
+<p align="center"><a href="docs/PROMPTS.md"><img src="media/thumbnail-free-tier.jpg" alt="473 art styles built with Claude Sonnet 5.5 on the free plan" width="100%"></a></p>
+
+The whole project, including the 473 art styles, was built in conversation with **Claude Sonnet 5.5 on the free plan**. The trick is to work in small, testable steps, keep everything in one file, and generate styles as **data plus generator functions** instead of hand-writing each one.
+
+**The short version of the prompts:**
+1. *"Build a one-file three.js r128 endless space-flyer called Aurora Courier: gold rings are portals to new art styles."*
+2. *"Make the loop solid: pooled objects, 3 hearts, combo, Story and Endless modes."*
+3. *"Add a style system where each style is a data object and `applyStyle(id)` swaps everything. Start with 10, then add batches of 40 to 50 from compact tables."*
+4. *"Audit every style in a headless browser, then merge look-alikes."*
+5. *"Generate all music and sound with Web Audio, tuned by style."*
+6. *"Add cutscenes, four endings, a cool loading screen, adaptive quality and a style picker."*
+7. *"Test everything, film a trailer from the real game, write the README, package the apps."*
+
+👉 **Copy-paste prompts for every step, plus tips for staying inside the free limit: [docs/PROMPTS.md](docs/PROMPTS.md)**
 
 ## 🏗️ HTML architecture
 
@@ -586,11 +667,20 @@ All 473 gallery images were captured automatically from the running game, one pe
 ## 📁 Repository layout
 
 ```
-├── index.html                  # the game (same file as Aurora_Courier.html)
-├── Aurora_Courier.html         # the game, original filename
-├── docs/STYLES.md              # all 473 art styles (table)
-├── media/styles/               # one screenshot per art style
-├── media/                      # trailer video, preview GIF, screenshots
+├── index.html                  # the game (offline-ready, uses lib/three.min.js)
+├── Aurora_Courier.html         # standalone single-file version (3D engine from CDN)
+├── manifest.webmanifest        # PWA manifest
+├── sw.js                       # service worker (offline cache)
+├── lib/three.min.js            # three.js r128, bundled for offline play
+├── icons/                      # app icons (192, 512, maskable, 1024)
+├── desktop/                    # Electron wrapper: Windows, macOS, Linux
+├── mobile/                     # Capacitor wrapper: Android APK, iOS project
+├── .github/workflows/          # build-apps.yml: builds all packages in the cloud
+├── docs/
+│   ├── PROMPTS.md              # prompt playbook for building a game like this
+│   └── STYLES.md               # all 473 art styles (gallery)
+├── media/                      # trailer, thumbnails, preview GIF, screenshots
+│   └── styles/                 # one screenshot per art style
 └── LICENSE
 ```
 

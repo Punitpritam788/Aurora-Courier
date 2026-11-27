@@ -1,0 +1,7 @@
+node_modules/
+desktop/game/
+desktop/build/
+desktop/dist/
+mobile/www/
+mobile/android/
+mobile/ios/

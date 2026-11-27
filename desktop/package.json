@@ -1,0 +1,30 @@
+{
+  "name": "aurora-courier-desktop",
+  "version": "1.0.0",
+  "description": "Aurora Courier - desktop app (Windows, macOS, Linux)",
+  "main": "main.js",
+  "author": "Aurora Courier",
+  "license": "MIT",
+  "scripts": {
+    "prepare-game": "node prepare.js",
+    "start": "node prepare.js && electron .",
+    "dist": "node prepare.js && electron-builder --publish never",
+    "dist:win": "node prepare.js && electron-builder --win --publish never",
+    "dist:mac": "node prepare.js && electron-builder --mac --publish never",
+    "dist:linux": "node prepare.js && electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.auroracourier.game",
+    "productName": "Aurora Courier",
+    "files": ["main.js", "game/**/*", "package.json"],
+    "icon": "build/icon.png",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "win": { "target": ["nsis", "portable"] },
+    "mac": { "target": ["dmg", "zip"], "category": "public.app-category.games" },
+    "linux": { "target": ["AppImage", "deb"], "category": "Game" }
+  }
+}
