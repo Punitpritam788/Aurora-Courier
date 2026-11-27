@@ -1,479 +1,121 @@
 # All 473 art styles
 
-Every gold ring portal in Aurora Courier swaps the whole world into a new art style.
-
-| # | Style | Render mode |
-|---|---|---|
-| 1 | Pixel Art | std |
-| 2 | Retro Game 3D (PS2) | std |
-| 3 | 3D CGI (Cinematic Render) | std |
-| 4 | Toy Bricks (Lego-style) | std |
-| 5 | Low Poly (Low Poly / Cubism / Isometric) | std |
-| 6 | Voxel | std |
-| 7 | Game Boy | toon |
-| 8 | VHS Glitch | toon |
-| 9 | Retro Web (Desktop 95 / Webcore) | std |
-| 10 | Bento Grid | std |
-| 11 | E-Ink Paper | toon |
-| 12 | Flash Photo (Candid / Indie Sleaze) | std |
-| 13 | Neon Wireframe (Glow / Neon Grid / Hologram) | wire |
-| 14 | Synthwave & Vaporwave | toon |
-| 15 | Cyberpunk Neon | toon |
-| 16 | Terminal Phosphor (Amber / Cybercore) | wire |
-| 17 | Acid Graphic | std |
-| 18 | Lunar & Siren Glow | std |
-| 19 | Raygun Gothic | std |
-| 20 | Iridescent (Alien / Mermaidcore) | std |
-| 21 | Future Medieval | toon |
-| 22 | Chrome & Silver (Chrome Future / Tarakasi) | std |
-| 23 | Comic Book | toon |
-| 24 | Flat Vector (Vector / Layered Dusk / Duotone) | basic |
-| 25 | Silhouette | basic |
-| 26 | Japanese Woodblock (Ukiyo-e / Kalamkari) | toon |
-| 27 | Risograph Print | basic |
-| 28 | Art Deco Poster | std |
-| 29 | Linocut & Zine Print | toon |
-| 30 | Bauhaus & Swiss Grid | std |
-| 31 | Memphis & Maximalism | std |
-| 32 | Psychedelic 60s | toon |
-| 33 | Neubrutalism | toon |
-| 34 | Op Art | basic |
-| 35 | Mid-Century Poster (WPA / Matchbox / Atomic / Groovy) | basic |
-| 36 | Street Art (Graffiti / Stencil) | toon |
-| 37 | Rubber Hose 1930s | toon |
-| 38 | Pointillism | toon |
-| 39 | Fauvism | toon |
-| 40 | Dopamine & Kidcore | toon |
-| 41 | Woodcut Print | toon |
-| 42 | Scratchboard | toon |
-| 43 | 60s Spy Titles | toon |
-| 44 | Chalkboard | wire |
-| 45 | Line Art (Minimal / Pencil / Sketchbook / Santhal) | wire |
-| 46 | Cut Paper (Cutout / Quilling / Sanjhi) | std |
-| 47 | Watercolor & Impressionist | toon |
-| 48 | Ink & Charcoal Wash | toon |
-| 49 | Stained Glass | std |
-| 50 | Blueprint | wire |
-| 51 | Crayon Doodle | toon |
-| 52 | Painterly Swirl | toon |
-| 53 | Origami Fold | std |
-| 54 | Delft Porcelain | toon |
-| 55 | Indigo Stitch & Block Print (Sashiko / Ajrakh) | toon |
-| 56 | Gouache (Storybook / Kangra Miniature) | toon |
-| 57 | Cross-Stitch & Knit | basic |
-| 58 | Mosaic Tile | std |
-| 59 | Greek Pottery | toon |
-| 60 | Etch A Sketch | wire |
-| 61 | Notebook Doodle | toon |
-| 62 | Felt Patchwork Quilt | std |
-| 63 | Gold Line Art (Gold on Black) | wire |
-| 64 | Impasto Oil Paint | std |
-| 65 | Colored Pencil | toon |
-| 66 | Clay 3D (Clay / Cozy / Geometry) | std |
-| 67 | Anime Sky | toon |
-| 68 | Kawaii & Dollcore | std |
-| 69 | Dreamy Pastel (Dreamcore / Twee) | std |
-| 70 | Atmospheric Gradient | std |
-| 71 | Inflatable & Y2K Candy | std |
-| 72 | Glass & Gloss (Liquid / Frosted / Frutiger) | std |
-| 73 | Coquette / Ballet / Fairy | toon |
-| 74 | Barbiecore Pink | std |
-| 75 | Quiet Luxury & Scandinavian | std |
-| 76 | Film Noir (Noir / Darkroom) | toon |
-| 77 | Steampunk Brass | std |
-| 78 | Brutalist Concrete | std |
-| 79 | Gothic & Black Cherry | toon |
-| 80 | Cottagecore & Goblincore | toon |
-| 81 | Dark Academia & Royal | toon |
-| 82 | Solarpunk & Art Nouveau | toon |
-| 83 | Tarot & Celestial Chart | toon |
-| 84 | Organic & Boho Earth | std |
-| 85 | Witchcore | toon |
-| 86 | Gorpcore Trail | std |
-| 87 | Wild West | toon |
-| 88 | Naive & Pithora Folk | toon |
-| 89 | Madhubani (Bihar) | toon |
-| 90 | Warli / Saura / Mandana (white on earth) | basic |
-| 91 | Gond Painting | toon |
-| 92 | Gold-Leaf Icon (Tanjore / Mysore / Byzantine) | std |
-| 93 | Mughal Miniature & Meenakari | toon |
-| 94 | Scroll Painting (Phad / Cheriyal) | toon |
-| 95 | Kalighat Pat (Kolkata) | toon |
-| 96 | Kerala Mural | toon |
-| 97 | Pichwai Lotus (Rajasthan) | toon |
-| 98 | Thangka (Ladakh, Sikkim) | toon |
-| 99 | Phulkari (Punjab) | toon |
-| 100 | Bandhani (Gujarat, Rajasthan) | toon |
-| 101 | Cave Painting (Lascaux) | std |
-| 102 | Heraldry | toon |
-| 103 | Millefleur Tapestry | toon |
-| 104 | Kamon Crest | toon |
-| 105 | Copperplate Engraving | toon |
-| 106 | Chronophotography | toon |
-| 107 | Tattoo Flash | toon |
-| 108 | Contour Map | toon |
-| 109 | Enamel Pin | toon |
-| 110 | Atlas Glyph Tiles | basic |
-| 111 | Blob Mosaic | toon |
-| 112 | ASCII Density (Portrait / Field) | toon |
-| 113 | Teletext Page | basic |
-| 114 | Maze War (1-bit) | wire |
-| 115 | Code Poem | toon |
-| 116 | Tomb Painting | toon |
-| 117 | Illuminated Initial | toon |
-| 118 | Proportion Study (Leonardo) | toon |
-| 119 | Strongman Bill (Letterpress) | toon |
-| 120 | Constructivism Poster | toon |
-| 121 | Golden Age Comic | toon |
-| 122 | Diner Neon | toon |
-| 123 | Silkscreen Four-Up | toon |
-| 124 | Line Printer | toon |
-| 125 | Embroidered Patch | toon |
-| 126 | Media Player Skin | std |
-| 127 | Holo Sticker | toon |
-| 128 | Vista Aero Glass | std |
-| 129 | Thermal Camera | toon |
-| 130 | Security X-ray | toon |
-| 131 | 1920s Silent Film | toon |
-| 132 | Circuit Board | std |
-| 133 | LiDAR Point Cloud | wire |
-| 134 | Spreadsheet Film | std |
-| 135 | Tilt-Shift Miniature | std |
-| 136 | Under the Microscope | toon |
-| 137 | Kirigami Paper Pop-up | std |
-| 138 | Vector Beam (Phosphor Trails) | wire |
-| 139 | Sketch-to-3D Draft (Pencil to Solid) | toon |
-| 140 | Comic Hybrid 2D-3D (Halftone & Chromatic) | toon |
-| 141 | Painterly 3D (Brush & Rim Light) | toon |
-| 142 | Neon Anime 3D (Idol Sparkle) | toon |
-| 143 | Retro 90s Anime Cel (Film Grain) | toon |
-| 144 | Stop-Motion Claymation (8 fps) | std |
-| 145 | Stop-Motion Felt Puppet (10 fps) | std |
-| 146 | Hand-Drawn Cartoon (On Twos, 12 fps) | toon |
-| 147 | Rotoscope Line Boil | wire |
-| 148 | Cutout Animation (Jointed Paper, 12 fps) | basic |
-| 149 | Whiteboard Marker Doodle | wire |
-| 150 | Motion Graphics Gradient Flat | basic |
-| 151 | Sand Animation (Backlit) | std |
-| 152 | Rough Sketch Digital (Scribble Lines) | toon |
-| 153 | Painterly Storybook 3D (Canvas Weave) | toon |
-| 154 | HD-2D (Pixel Sprites, Tilt-Shift) | toon |
-| 155 | Modern Pixel (Dithered Glow) | toon |
-| 156 | PS1 Wobble (32-bit Low-Poly) | std |
-| 157 | 1-Bit Dither (Monochrome) | toon |
-| 158 | Deep-Fried Meme | toon |
-| 159 | Liminal Office (Yellow Rooms) | std |
-| 160 | Lo-fi Night Study | toon |
-| 161 | Dark Fantasy Ruins (Painterly Fog) | toon |
-| 162 | Hand-Painted Fantasy MMO | toon |
-| 163 | Cozy Pixel Farm (16-bit) | toon |
-| 164 | De Stijl & Suprematism | toon |
-| 165 | Surrealism (Dream Desert) | toon |
-| 166 | Abstract Expressionism Drip | toon |
-| 167 | Baroque Chiaroscuro | toon |
-| 168 | Rococo Pastel | toon |
-| 169 | Matisse Cut-Outs | basic |
-| 170 | Celtic Knotwork | toon |
-| 171 | Islamic Geometric (Zellige / Iznik) | toon |
-| 172 | Shan Shui Ink Landscape | toon |
-| 173 | Chinese Paper-Cut & Lanterns | toon |
-| 174 | Kintsugi Gold Repair | toon |
-| 175 | Manga Screentone | toon |
-| 176 | Calavera & Papel Picado | toon |
-| 177 | Kente Strip Weave | toon |
-| 178 | Ndebele Geometric | toon |
-| 179 | Mudcloth (Bogolan) | basic |
-| 180 | Khokhloma & Matryoshka | toon |
-| 181 | Dala Horse (Scandinavian Folk) | toon |
-| 182 | Pictogram (Isotype Wayfinding) | basic |
-| 183 | Wayang Kulit Shadow Puppet | toon |
-| 184 | Pattachitra (Odisha) | toon |
-| 185 | Pattachitra: Krishna Leela | toon |
-| 186 | Raghurajpur Palm-Leaf & Mural | toon |
-| 187 | Pipili Applique | toon |
-| 188 | Sambalpuri & Bandha Ikat | toon |
-| 189 | Bomkai / Khandua / Berhampuri Silk | toon |
-| 190 | Kotpad & Tussar Natural Dye | toon |
-| 191 | Dongria Kandha Shawl | toon |
-| 192 | Metalwork (Dhokra / Brass / Copper / Iron) | std |
-| 193 | Flexible Brass Fish | std |
-| 194 | Ganjapa Round Cards | toon |
-| 195 | Rice-Paste Floor Art (Jhoti / Muruja / Kolam / Rangoli) | basic |
-| 196 | Sand & Grass Weave | std |
-| 197 | Stone Carving (Konark / Kalinga / Nilgiri) | std |
-| 198 | Wood & Horn Carving | std |
-| 199 | Lacquer & Wooden Toys | toon |
-| 200 | Papier-Mache Mask | toon |
-| 201 | Rath Yatra Chariot | toon |
-| 202 | Kuwahara Oil Smear | std |
-| 203 | Crosshatch by Light | toon |
-| 204 | Stipple Engraving | toon |
-| 205 | Anaglyph 3D Red-Cyan | toon |
-| 206 | Datamosh Smear | toon |
-| 207 | RGB Chromatic Split | toon |
-| 208 | Scanline CRT Curvature | toon |
-| 209 | Dreamcast / N64 Bilinear Smear | std |
-| 210 | Matcap Clay Sculpt | std |
-| 211 | Gooch Technical Shading | toon |
-| 212 | Rim-Lit Silhouette | toon |
-| 213 | Force Field Hex Shield | toon |
-| 214 | 3D Dissolve Burn | toon |
-| 215 | Stylized Fire | toon |
-| 216 | Stencil Impossible Cube | std |
-| 217 | Pointillism Screen | toon |
-| 218 | Stylized Waterfall Flow | toon |
-| 219 | Interactive Snow | std |
-| 220 | Volumetric God Rays | toon |
-| 221 | Caustic Floor Light | std |
-| 222 | Dithered Transparency Fade | toon |
-| 223 | Depth-of-Field Bokeh | std |
-| 224 | Underwater Tint | std |
-| 225 | Light Painting Long Exposure | wire |
-| 226 | Night Vision Green | toon |
-| 227 | Scale2x Pixel Smoothing | std |
-| 228 | Mandala Kaleidoscope | toon |
-| 229 | Lite-Brite Pegboard | toon |
-| 230 | Anamorphic Lens Flare | toon |
-| 231 | Cross-Processed Film | toon |
-| 232 | Pixel Sort Glitch | toon |
-| 233 | Terragen Haze Landscape | std |
-| 234 | Pictorialism Soft Focus | toon |
-| 235 | Threshold Ink Cutoff | toon |
-| 236 | Silver Plate Relief | std |
-| 237 | Gold Foil Emboss | std |
-| 238 | Lumen Print Solarized | toon |
-| 239 | Connected Dots Network | toon |
-| 240 | Displaced Rings | toon |
-| 241 | Swirl Whirlpool | toon |
-| 242 | Glowing Particle Grid | toon |
-| 243 | Signal Rot Failing Scan | toon |
-| 244 | Sobel Edge Trace | std |
-| 245 | Neon Edge Trace | std |
-| 246 | Pen Plotter Hatch | toon |
-| 247 | Plotter Spiral Line | toon |
-| 248 | Squiggle Scanline Plot | toon |
-| 249 | Neon Vice Sunset (Miami Crime-Caper) | std |
-| 250 | Kolam Pulli Dot Loops (Rice-Flour) | toon |
-| 251 | Blob Tracking Boxes | toon |
-| 252 | Red Marker Annotations | std |
-| 253 | Morphological Erosion | toon |
-| 254 | Tone Pattern Replace | std |
-| 255 | Gaussian Splat Scan | std |
-| 256 | Urban Sketch | toon |
-| 257 | Pen Plotter | wire |
-| 258 | Oscilloscope Math | wire |
-| 259 | Flow-field Wind Lines | wire |
-| 260 | Firefly Pointillism | wire |
-| 261 | Radar Sweep | wire |
-| 262 | Paper Lantern | std |
-| 263 | Isometric Picture Book | std |
-| 264 | Midcentury Toon (UPA) | toon |
-| 265 | Sci-fi Toon Cel | toon |
-| 266 | Marker Paper | toon |
-| 267 | iPad Sketch Line | toon |
-| 268 | Sketchnote Boxes | toon |
-| 269 | Stick Explainer | wire |
-| 270 | Telestrator Chalk Marks | toon |
-| 271 | White Model Grey-Box | std |
-| 272 | Teardown Exploded View | std |
-| 273 | Precise Mechanism Steel | std |
-| 274 | Transit Map Lines | std |
-| 275 | Map Explainer Parchment | toon |
-| 276 | Satellite Briefing | wire |
-| 277 | Hologram HUD Planes | toon |
-| 278 | Neon Tube Signs | toon |
-| 279 | Isometric Infographic | std |
-| 280 | Dataviz Bars and Dots | std |
-| 281 | Swiss Motion Red Grid | std |
-| 282 | Text Flash Cuts | std |
-| 283 | Kino Montage Diagonal | toon |
-| 284 | City Symphony Montage | toon |
-| 285 | Silhouette Rhythm Bands | std |
-| 286 | Printed Long Take | toon |
-| 287 | Vintage Collage Cut-Outs | toon |
-| 288 | Dark Documentary | toon |
-| 289 | Dark Keynote Stage | toon |
-| 290 | Game Show Stage | toon |
-| 291 | Visual Investigation Corkboard | toon |
-| 292 | Halftone Dossier | toon |
-| 293 | Hardcore Info Diagram | wire |
-| 294 | Comic History Panel | toon |
-| 295 | News Ticker Package | std |
-| 296 | Briefing Board Slides | std |
-| 297 | Assembly Line Diagram | std |
-| 298 | Archive Light Table | toon |
-| 299 | Pip Simulation Petri | toon |
-| 300 | Living Screencast UI | std |
-| 301 | Desktop Flythrough | toon |
-| 302 | Flat Space Explainer | wire |
-| 303 | Microgame Bold Screens | std |
-| 304 | Crayon Storybook | toon |
-| 305 | Cyanotype Print | toon |
-| 306 | Albumen and Bromoil Sepia | toon |
-| 307 | Chromolithograph | toon |
-| 308 | Aquatint Tone Plate | toon |
-| 309 | Gyotaku Fish Print | toon |
-| 310 | Suminagashi Marbling | toon |
-| 311 | Shibori Indigo Resist | toon |
-| 312 | Mokume-gane Wood Metal | std |
-| 313 | Scrimshaw on Ivory | toon |
-| 314 | Herbarium Plate | toon |
-| 315 | Encaustic Wax | std |
-| 316 | Alcohol Ink Bloom | toon |
-| 317 | Blacklight Velvet | toon |
-| 318 | Photogram Luminogram | toon |
-| 319 | Autochrome Dufaycolor | toon |
-| 320 | Faded Polaroid Frame | toon |
-| 321 | Carnival Glass | std |
-| 322 | Cibulak Blue Onion Porcelain | std |
-| 323 | Vitreous Enamel | std |
-| 324 | Palekh Black Lacquer | std |
-| 325 | Fayum Encaustic Portrait | std |
-| 326 | Illuminated Manuscript Page | toon |
-| 327 | Inuit Soapstone Carving | std |
-| 328 | Pacific Northwest Formline | toon |
-| 329 | Samoan Tatau Pattern | toon |
-| 330 | Dayak Hornbill Spirals | toon |
-| 331 | Chicano Mural | toon |
-| 332 | Harlem Renaissance Flat | toon |
-| 333 | Divisionism Strokes | toon |
-| 334 | Futurism Motion Ghosts | toon |
-| 335 | Analytic Cubism | toon |
-| 336 | Dada Ransom Collage | toon |
-| 337 | Color Field Rothko | std |
-| 338 | Pollock Drip Action | toon |
-| 339 | Neoclassical Marble | std |
-| 340 | Renaissance Sfumato | std |
-| 341 | Art Brut Outsider | toon |
-| 342 | Googie Space Age | std |
-| 343 | Afrofuturist Gold | std |
-| 344 | Zentangle Ink Patterns | toon |
-| 345 | Knolling Flat Lay | std |
-| 346 | Die-Cut Sticker Sheet | std |
-| 347 | Character Design Sheet | toon |
-| 348 | Papercraft Shadow Box | std |
-| 349 | Pebble Art | std |
-| 350 | Long Exposure Trails | wire |
-| 351 | Macro Lens Bokeh | std |
-| 352 | Double Exposure | toon |
-| 353 | Neo-Baroque Gold | std |
-| 354 | Aboriginal Dot Painting | toon |
-| 355 | Maori Koru and Tukutuku | toon |
-| 356 | Navajo Stepped Weave | std |
-| 357 | Haida Totem Carving | std |
-| 358 | Andean Aguayo Stripes | std |
-| 359 | Huichol Yarn Painting | toon |
-| 360 | Otomi Embroidery Animals | toon |
-| 361 | Mola Layered Appliqué | toon |
-| 362 | Talavera Tile | std |
-| 363 | Azulejo Blue Panels | std |
-| 364 | Persian Carpet Medallion | std |
-| 365 | Ebru Marbling | toon |
-| 366 | Arabic Calligraphy Flourish | toon |
-| 367 | Javanese Batik Wax-Resist | toon |
-| 368 | Central Asian Ikat | std |
-| 369 | Suzani Embroidery | toon |
-| 370 | Hmong Paj Ntaub | std |
-| 371 | Lai Thai Gold Flames | std |
-| 372 | Balinese Village Painting | toon |
-| 373 | Korean Minhwa on Hanji | toon |
-| 374 | Zen Ensō Brush Circle | toon |
-| 375 | Nihonga Mineral Pigment | toon |
-| 376 | Edo Kiriko Cut Glass | std |
-| 377 | Cloisonné Enamel | std |
-| 378 | Dunhuang Cave Mural | toon |
-| 379 | Tibetan Sand Mandala | toon |
-| 380 | Coptic Icon Panel | toon |
-| 381 | Benin Bronze Relief | std |
-| 382 | Adinkra Stamp Symbols | toon |
-| 383 | Berber Rug Diamonds | std |
-| 384 | Maasai Beadwork | std |
-| 385 | Shipibo Kené Labyrinth | toon |
-| 386 | Inca Precision Stonework | std |
-| 387 | Gzhel Blue-White Ceramic | std |
-| 388 | Pysanky Wax-Resist Eggs | toon |
-| 389 | Pennsylvania Dutch Hex Signs | toon |
-| 390 | Rosemaling Folk Painting | toon |
-| 391 | Viking Runestone Knotwork | std |
-| 392 | Cel-Shaded Anime Open World | toon |
-| 393 | Spider-Verse Halftone Offset | toon |
-| 394 | Borderlands Ink Cel | toon |
-| 395 | Okami Sumi-e Game | toon |
-| 396 | Journey Sand Dunes | std |
-| 397 | Monument Valley Geometry | std |
-| 398 | Limbo Silhouette Noir | std |
-| 399 | Hyper Light Neon Pixel | toon |
-| 400 | Tron Legacy Grid | wire |
-| 401 | Block World Voxel Textured | std |
-| 402 | Cartoon Realism Battle | toon |
-| 403 | Painterly Smudge Portrait | std |
-| 404 | Hero Shooter Flat Neon | toon |
-| 405 | Wes Anderson Symmetry | std |
-| 406 | Technicolor Three-Strip | toon |
-| 407 | Super 8 Home Movie | toon |
-| 408 | Found Footage Camcorder | toon |
-| 409 | Analog Horror Broadcast | toon |
-| 410 | Ghibli Painted Meadow | toon |
-| 411 | Retro Space Opera Pulp | toon |
-| 412 | Y2K Webcore Chrome Bubbles | std |
-| 413 | Frutiger Aero Nature | std |
-| 414 | Brain Rot Maximalism | toon |
-| 415 | Weirdcore Liminal Pool | std |
-| 416 | Cyber Sigilism Chrome | wire |
-| 417 | Blokecore Fabric Kit | toon |
-| 418 | Aeriform Soft AI Gradients | std |
-| 419 | Claymorphism Soft Plastic | std |
-| 420 | Voxel Diorama Tilt-Shift | std |
-| 421 | NeRF Dream Fog | std |
-| 422 | Hyperreal AI Video Drift | std |
-| 423 | Plush Velvet Squish | std |
-| 424 | Xerox Photocopy Zine | toon |
-| 425 | Bubble Letter Pop | std |
-| 426 | Organic Earth Texture | std |
-| 427 | Retro Hardware Glow | toon |
-| 428 | Lo-fi Girl Window Room | toon |
-| 429 | Dymaxion Fuller Map | toon |
-| 430 | Nautical Chart | toon |
-| 431 | Star Atlas Planisphere | wire |
-| 432 | Anatomical Illustration | toon |
-| 433 | Botanical Plate | toon |
-| 434 | Entomology Drawer | toon |
-| 435 | Patent Drawing | wire |
-| 436 | Technical Manual Isometric | wire |
-| 437 | Flat-Pack Instruction Manual | std |
-| 438 | Punch Card Mainframe | toon |
-| 439 | Amiga Workbench Four-Colour | std |
-| 440 | Commodore 64 Palette | std |
-| 441 | ZX Spectrum Attribute Clash | std |
-| 442 | Apple II Hi-Res Artifact | std |
-| 443 | CGA Cyan-Magenta Palette | std |
-| 444 | Vectrex Colour Overlay | wire |
-| 445 | Laserdisc Cartoon Arcade | toon |
-| 446 | Lenticular Holo Card | std |
-| 447 | Terrazzo Chip Speckle | std |
-| 448 | Kandinsky Floating Shapes | toon |
-| 449 | Liquid Mercury Chrome | std |
-| 450 | Lava Lamp Blobs | std |
-| 451 | Bubble Wrap Plastic | std |
-| 452 | Ice Crystal Facets | std |
-| 453 | Lava and Obsidian | std |
-| 454 | Wood Marquetry Inlay | std |
-| 455 | Tooled Leather | std |
-| 456 | Rusted Industrial Decay | std |
-| 457 | Neon Noir Rain | toon |
-| 458 | Van Gogh Starry Night Swirl | toon |
-| 459 | Leonardo Sfumato Chiaroscuro | std |
-| 460 | Michelangelo Sistine Fresco | std |
-| 461 | Picasso Cubist Portrait | std |
-| 462 | Monet Water-Lily Dabs | toon |
-| 463 | Munch Scream Waves | toon |
-| 464 | Klimt Gold Mosaic | std |
-| 465 | Warhol Pop Quad Screenprint | std |
-| 466 | Lichtenstein Ben-Day Comic | std |
-| 467 | Haring Bold Dance Lines | std |
-| 468 | Banksy Spray Stencil | std |
-| 469 | Cezanne Constructive Facets | toon |
-| 470 | Jamini Roy Bold Line Folk | std |
-| 471 | M.F. Husain Bold Horse Strokes | std |
-| 472 | Mucha Art Nouveau Halo | std |
-| 473 | Raja Ravi Varma Oil Glow | std |
+<table><tr><td align="center" width="25%"><img src="../media/styles/001.jpg" width="100%"><br><sub><b>1. Pixel Art</b></sub></td><td align="center" width="25%"><img src="../media/styles/002.jpg" width="100%"><br><sub><b>2. Retro Game 3D (PS2)</b></sub></td><td align="center" width="25%"><img src="../media/styles/003.jpg" width="100%"><br><sub><b>3. 3D CGI (Cinematic Render)</b></sub></td><td align="center" width="25%"><img src="../media/styles/004.jpg" width="100%"><br><sub><b>4. Toy Bricks (Lego-style)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/005.jpg" width="100%"><br><sub><b>5. Low Poly (Low Poly / Cubism / Isometric)</b></sub></td><td align="center" width="25%"><img src="../media/styles/006.jpg" width="100%"><br><sub><b>6. Voxel</b></sub></td><td align="center" width="25%"><img src="../media/styles/007.jpg" width="100%"><br><sub><b>7. Game Boy</b></sub></td><td align="center" width="25%"><img src="../media/styles/008.jpg" width="100%"><br><sub><b>8. VHS Glitch</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/009.jpg" width="100%"><br><sub><b>9. Retro Web (Desktop 95 / Webcore)</b></sub></td><td align="center" width="25%"><img src="../media/styles/010.jpg" width="100%"><br><sub><b>10. Bento Grid</b></sub></td><td align="center" width="25%"><img src="../media/styles/011.jpg" width="100%"><br><sub><b>11. E-Ink Paper</b></sub></td><td align="center" width="25%"><img src="../media/styles/012.jpg" width="100%"><br><sub><b>12. Flash Photo (Candid / Indie Sleaze)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/013.jpg" width="100%"><br><sub><b>13. Neon Wireframe (Glow / Neon Grid / Hologram)</b></sub></td><td align="center" width="25%"><img src="../media/styles/014.jpg" width="100%"><br><sub><b>14. Synthwave &amp; Vaporwave</b></sub></td><td align="center" width="25%"><img src="../media/styles/015.jpg" width="100%"><br><sub><b>15. Cyberpunk Neon</b></sub></td><td align="center" width="25%"><img src="../media/styles/016.jpg" width="100%"><br><sub><b>16. Terminal Phosphor (Amber / Cybercore)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/017.jpg" width="100%"><br><sub><b>17. Acid Graphic</b></sub></td><td align="center" width="25%"><img src="../media/styles/018.jpg" width="100%"><br><sub><b>18. Lunar &amp; Siren Glow</b></sub></td><td align="center" width="25%"><img src="../media/styles/019.jpg" width="100%"><br><sub><b>19. Raygun Gothic</b></sub></td><td align="center" width="25%"><img src="../media/styles/020.jpg" width="100%"><br><sub><b>20. Iridescent (Alien / Mermaidcore)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/021.jpg" width="100%"><br><sub><b>21. Future Medieval</b></sub></td><td align="center" width="25%"><img src="../media/styles/022.jpg" width="100%"><br><sub><b>22. Chrome &amp; Silver (Chrome Future / Tarakasi)</b></sub></td><td align="center" width="25%"><img src="../media/styles/023.jpg" width="100%"><br><sub><b>23. Comic Book</b></sub></td><td align="center" width="25%"><img src="../media/styles/024.jpg" width="100%"><br><sub><b>24. Flat Vector (Vector / Layered Dusk / Duotone)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/025.jpg" width="100%"><br><sub><b>25. Silhouette</b></sub></td><td align="center" width="25%"><img src="../media/styles/026.jpg" width="100%"><br><sub><b>26. Japanese Woodblock (Ukiyo-e / Kalamkari)</b></sub></td><td align="center" width="25%"><img src="../media/styles/027.jpg" width="100%"><br><sub><b>27. Risograph Print</b></sub></td><td align="center" width="25%"><img src="../media/styles/028.jpg" width="100%"><br><sub><b>28. Art Deco Poster</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/029.jpg" width="100%"><br><sub><b>29. Linocut &amp; Zine Print</b></sub></td><td align="center" width="25%"><img src="../media/styles/030.jpg" width="100%"><br><sub><b>30. Bauhaus &amp; Swiss Grid</b></sub></td><td align="center" width="25%"><img src="../media/styles/031.jpg" width="100%"><br><sub><b>31. Memphis &amp; Maximalism</b></sub></td><td align="center" width="25%"><img src="../media/styles/032.jpg" width="100%"><br><sub><b>32. Psychedelic 60s</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/033.jpg" width="100%"><br><sub><b>33. Neubrutalism</b></sub></td><td align="center" width="25%"><img src="../media/styles/034.jpg" width="100%"><br><sub><b>34. Op Art</b></sub></td><td align="center" width="25%"><img src="../media/styles/035.jpg" width="100%"><br><sub><b>35. Mid-Century Poster (WPA / Matchbox / Atomic / Groovy)</b></sub></td><td align="center" width="25%"><img src="../media/styles/036.jpg" width="100%"><br><sub><b>36. Street Art (Graffiti / Stencil)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/037.jpg" width="100%"><br><sub><b>37. Rubber Hose 1930s</b></sub></td><td align="center" width="25%"><img src="../media/styles/038.jpg" width="100%"><br><sub><b>38. Pointillism</b></sub></td><td align="center" width="25%"><img src="../media/styles/039.jpg" width="100%"><br><sub><b>39. Fauvism</b></sub></td><td align="center" width="25%"><img src="../media/styles/040.jpg" width="100%"><br><sub><b>40. Dopamine &amp; Kidcore</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/041.jpg" width="100%"><br><sub><b>41. Woodcut Print</b></sub></td><td align="center" width="25%"><img src="../media/styles/042.jpg" width="100%"><br><sub><b>42. Scratchboard</b></sub></td><td align="center" width="25%"><img src="../media/styles/043.jpg" width="100%"><br><sub><b>43. 60s Spy Titles</b></sub></td><td align="center" width="25%"><img src="../media/styles/044.jpg" width="100%"><br><sub><b>44. Chalkboard</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/045.jpg" width="100%"><br><sub><b>45. Line Art (Minimal / Pencil / Sketchbook / Santhal)</b></sub></td><td align="center" width="25%"><img src="../media/styles/046.jpg" width="100%"><br><sub><b>46. Cut Paper (Cutout / Quilling / Sanjhi)</b></sub></td><td align="center" width="25%"><img src="../media/styles/047.jpg" width="100%"><br><sub><b>47. Watercolor &amp; Impressionist</b></sub></td><td align="center" width="25%"><img src="../media/styles/048.jpg" width="100%"><br><sub><b>48. Ink &amp; Charcoal Wash</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/049.jpg" width="100%"><br><sub><b>49. Stained Glass</b></sub></td><td align="center" width="25%"><img src="../media/styles/050.jpg" width="100%"><br><sub><b>50. Blueprint</b></sub></td><td align="center" width="25%"><img src="../media/styles/051.jpg" width="100%"><br><sub><b>51. Crayon Doodle</b></sub></td><td align="center" width="25%"><img src="../media/styles/052.jpg" width="100%"><br><sub><b>52. Painterly Swirl</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/053.jpg" width="100%"><br><sub><b>53. Origami Fold</b></sub></td><td align="center" width="25%"><img src="../media/styles/054.jpg" width="100%"><br><sub><b>54. Delft Porcelain</b></sub></td><td align="center" width="25%"><img src="../media/styles/055.jpg" width="100%"><br><sub><b>55. Indigo Stitch &amp; Block Print (Sashiko / Ajrakh)</b></sub></td><td align="center" width="25%"><img src="../media/styles/056.jpg" width="100%"><br><sub><b>56. Gouache (Storybook / Kangra Miniature)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/057.jpg" width="100%"><br><sub><b>57. Cross-Stitch &amp; Knit</b></sub></td><td align="center" width="25%"><img src="../media/styles/058.jpg" width="100%"><br><sub><b>58. Mosaic Tile</b></sub></td><td align="center" width="25%"><img src="../media/styles/059.jpg" width="100%"><br><sub><b>59. Greek Pottery</b></sub></td><td align="center" width="25%"><img src="../media/styles/060.jpg" width="100%"><br><sub><b>60. Etch A Sketch</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/061.jpg" width="100%"><br><sub><b>61. Notebook Doodle</b></sub></td><td align="center" width="25%"><img src="../media/styles/062.jpg" width="100%"><br><sub><b>62. Felt Patchwork Quilt</b></sub></td><td align="center" width="25%"><img src="../media/styles/063.jpg" width="100%"><br><sub><b>63. Gold Line Art (Gold on Black)</b></sub></td><td align="center" width="25%"><img src="../media/styles/064.jpg" width="100%"><br><sub><b>64. Impasto Oil Paint</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/065.jpg" width="100%"><br><sub><b>65. Colored Pencil</b></sub></td><td align="center" width="25%"><img src="../media/styles/066.jpg" width="100%"><br><sub><b>66. Clay 3D (Clay / Cozy / Geometry)</b></sub></td><td align="center" width="25%"><img src="../media/styles/067.jpg" width="100%"><br><sub><b>67. Anime Sky</b></sub></td><td align="center" width="25%"><img src="../media/styles/068.jpg" width="100%"><br><sub><b>68. Kawaii &amp; Dollcore</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/069.jpg" width="100%"><br><sub><b>69. Dreamy Pastel (Dreamcore / Twee)</b></sub></td><td align="center" width="25%"><img src="../media/styles/070.jpg" width="100%"><br><sub><b>70. Atmospheric Gradient</b></sub></td><td align="center" width="25%"><img src="../media/styles/071.jpg" width="100%"><br><sub><b>71. Inflatable &amp; Y2K Candy</b></sub></td><td align="center" width="25%"><img src="../media/styles/072.jpg" width="100%"><br><sub><b>72. Glass &amp; Gloss (Liquid / Frosted / Frutiger)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/073.jpg" width="100%"><br><sub><b>73. Coquette / Ballet / Fairy</b></sub></td><td align="center" width="25%"><img src="../media/styles/074.jpg" width="100%"><br><sub><b>74. Barbiecore Pink</b></sub></td><td align="center" width="25%"><img src="../media/styles/075.jpg" width="100%"><br><sub><b>75. Quiet Luxury &amp; Scandinavian</b></sub></td><td align="center" width="25%"><img src="../media/styles/076.jpg" width="100%"><br><sub><b>76. Film Noir (Noir / Darkroom)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/077.jpg" width="100%"><br><sub><b>77. Steampunk Brass</b></sub></td><td align="center" width="25%"><img src="../media/styles/078.jpg" width="100%"><br><sub><b>78. Brutalist Concrete</b></sub></td><td align="center" width="25%"><img src="../media/styles/079.jpg" width="100%"><br><sub><b>79. Gothic &amp; Black Cherry</b></sub></td><td align="center" width="25%"><img src="../media/styles/080.jpg" width="100%"><br><sub><b>80. Cottagecore &amp; Goblincore</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/081.jpg" width="100%"><br><sub><b>81. Dark Academia &amp; Royal</b></sub></td><td align="center" width="25%"><img src="../media/styles/082.jpg" width="100%"><br><sub><b>82. Solarpunk &amp; Art Nouveau</b></sub></td><td align="center" width="25%"><img src="../media/styles/083.jpg" width="100%"><br><sub><b>83. Tarot &amp; Celestial Chart</b></sub></td><td align="center" width="25%"><img src="../media/styles/084.jpg" width="100%"><br><sub><b>84. Organic &amp; Boho Earth</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/085.jpg" width="100%"><br><sub><b>85. Witchcore</b></sub></td><td align="center" width="25%"><img src="../media/styles/086.jpg" width="100%"><br><sub><b>86. Gorpcore Trail</b></sub></td><td align="center" width="25%"><img src="../media/styles/087.jpg" width="100%"><br><sub><b>87. Wild West</b></sub></td><td align="center" width="25%"><img src="../media/styles/088.jpg" width="100%"><br><sub><b>88. Naive &amp; Pithora Folk</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/089.jpg" width="100%"><br><sub><b>89. Madhubani (Bihar)</b></sub></td><td align="center" width="25%"><img src="../media/styles/090.jpg" width="100%"><br><sub><b>90. Warli / Saura / Mandana (white on earth)</b></sub></td><td align="center" width="25%"><img src="../media/styles/091.jpg" width="100%"><br><sub><b>91. Gond Painting</b></sub></td><td align="center" width="25%"><img src="../media/styles/092.jpg" width="100%"><br><sub><b>92. Gold-Leaf Icon (Tanjore / Mysore / Byzantine)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/093.jpg" width="100%"><br><sub><b>93. Mughal Miniature &amp; Meenakari</b></sub></td><td align="center" width="25%"><img src="../media/styles/094.jpg" width="100%"><br><sub><b>94. Scroll Painting (Phad / Cheriyal)</b></sub></td><td align="center" width="25%"><img src="../media/styles/095.jpg" width="100%"><br><sub><b>95. Kalighat Pat (Kolkata)</b></sub></td><td align="center" width="25%"><img src="../media/styles/096.jpg" width="100%"><br><sub><b>96. Kerala Mural</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/097.jpg" width="100%"><br><sub><b>97. Pichwai Lotus (Rajasthan)</b></sub></td><td align="center" width="25%"><img src="../media/styles/098.jpg" width="100%"><br><sub><b>98. Thangka (Ladakh, Sikkim)</b></sub></td><td align="center" width="25%"><img src="../media/styles/099.jpg" width="100%"><br><sub><b>99. Phulkari (Punjab)</b></sub></td><td align="center" width="25%"><img src="../media/styles/100.jpg" width="100%"><br><sub><b>100. Bandhani (Gujarat, Rajasthan)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/101.jpg" width="100%"><br><sub><b>101. Cave Painting (Lascaux)</b></sub></td><td align="center" width="25%"><img src="../media/styles/102.jpg" width="100%"><br><sub><b>102. Heraldry</b></sub></td><td align="center" width="25%"><img src="../media/styles/103.jpg" width="100%"><br><sub><b>103. Millefleur Tapestry</b></sub></td><td align="center" width="25%"><img src="../media/styles/104.jpg" width="100%"><br><sub><b>104. Kamon Crest</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/105.jpg" width="100%"><br><sub><b>105. Copperplate Engraving</b></sub></td><td align="center" width="25%"><img src="../media/styles/106.jpg" width="100%"><br><sub><b>106. Chronophotography</b></sub></td><td align="center" width="25%"><img src="../media/styles/107.jpg" width="100%"><br><sub><b>107. Tattoo Flash</b></sub></td><td align="center" width="25%"><img src="../media/styles/108.jpg" width="100%"><br><sub><b>108. Contour Map</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/109.jpg" width="100%"><br><sub><b>109. Enamel Pin</b></sub></td><td align="center" width="25%"><img src="../media/styles/110.jpg" width="100%"><br><sub><b>110. Atlas Glyph Tiles</b></sub></td><td align="center" width="25%"><img src="../media/styles/111.jpg" width="100%"><br><sub><b>111. Blob Mosaic</b></sub></td><td align="center" width="25%"><img src="../media/styles/112.jpg" width="100%"><br><sub><b>112. ASCII Density (Portrait / Field)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/113.jpg" width="100%"><br><sub><b>113. Teletext Page</b></sub></td><td align="center" width="25%"><img src="../media/styles/114.jpg" width="100%"><br><sub><b>114. Maze War (1-bit)</b></sub></td><td align="center" width="25%"><img src="../media/styles/115.jpg" width="100%"><br><sub><b>115. Code Poem</b></sub></td><td align="center" width="25%"><img src="../media/styles/116.jpg" width="100%"><br><sub><b>116. Tomb Painting</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/117.jpg" width="100%"><br><sub><b>117. Illuminated Initial</b></sub></td><td align="center" width="25%"><img src="../media/styles/118.jpg" width="100%"><br><sub><b>118. Proportion Study (Leonardo)</b></sub></td><td align="center" width="25%"><img src="../media/styles/119.jpg" width="100%"><br><sub><b>119. Strongman Bill (Letterpress)</b></sub></td><td align="center" width="25%"><img src="../media/styles/120.jpg" width="100%"><br><sub><b>120. Constructivism Poster</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/121.jpg" width="100%"><br><sub><b>121. Golden Age Comic</b></sub></td><td align="center" width="25%"><img src="../media/styles/122.jpg" width="100%"><br><sub><b>122. Diner Neon</b></sub></td><td align="center" width="25%"><img src="../media/styles/123.jpg" width="100%"><br><sub><b>123. Silkscreen Four-Up</b></sub></td><td align="center" width="25%"><img src="../media/styles/124.jpg" width="100%"><br><sub><b>124. Line Printer</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/125.jpg" width="100%"><br><sub><b>125. Embroidered Patch</b></sub></td><td align="center" width="25%"><img src="../media/styles/126.jpg" width="100%"><br><sub><b>126. Media Player Skin</b></sub></td><td align="center" width="25%"><img src="../media/styles/127.jpg" width="100%"><br><sub><b>127. Holo Sticker</b></sub></td><td align="center" width="25%"><img src="../media/styles/128.jpg" width="100%"><br><sub><b>128. Vista Aero Glass</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/129.jpg" width="100%"><br><sub><b>129. Thermal Camera</b></sub></td><td align="center" width="25%"><img src="../media/styles/130.jpg" width="100%"><br><sub><b>130. Security X-ray</b></sub></td><td align="center" width="25%"><img src="../media/styles/131.jpg" width="100%"><br><sub><b>131. 1920s Silent Film</b></sub></td><td align="center" width="25%"><img src="../media/styles/132.jpg" width="100%"><br><sub><b>132. Circuit Board</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/133.jpg" width="100%"><br><sub><b>133. LiDAR Point Cloud</b></sub></td><td align="center" width="25%"><img src="../media/styles/134.jpg" width="100%"><br><sub><b>134. Spreadsheet Film</b></sub></td><td align="center" width="25%"><img src="../media/styles/135.jpg" width="100%"><br><sub><b>135. Tilt-Shift Miniature</b></sub></td><td align="center" width="25%"><img src="../media/styles/136.jpg" width="100%"><br><sub><b>136. Under the Microscope</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/137.jpg" width="100%"><br><sub><b>137. Kirigami Paper Pop-up</b></sub></td><td align="center" width="25%"><img src="../media/styles/138.jpg" width="100%"><br><sub><b>138. Vector Beam (Phosphor Trails)</b></sub></td><td align="center" width="25%"><img src="../media/styles/139.jpg" width="100%"><br><sub><b>139. Sketch-to-3D Draft (Pencil to Solid)</b></sub></td><td align="center" width="25%"><img src="../media/styles/140.jpg" width="100%"><br><sub><b>140. Comic Hybrid 2D-3D (Halftone &amp; Chromatic)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/141.jpg" width="100%"><br><sub><b>141. Painterly 3D (Brush &amp; Rim Light)</b></sub></td><td align="center" width="25%"><img src="../media/styles/142.jpg" width="100%"><br><sub><b>142. Neon Anime 3D (Idol Sparkle)</b></sub></td><td align="center" width="25%"><img src="../media/styles/143.jpg" width="100%"><br><sub><b>143. Retro 90s Anime Cel (Film Grain)</b></sub></td><td align="center" width="25%"><img src="../media/styles/144.jpg" width="100%"><br><sub><b>144. Stop-Motion Claymation (8 fps)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/145.jpg" width="100%"><br><sub><b>145. Stop-Motion Felt Puppet (10 fps)</b></sub></td><td align="center" width="25%"><img src="../media/styles/146.jpg" width="100%"><br><sub><b>146. Hand-Drawn Cartoon (On Twos, 12 fps)</b></sub></td><td align="center" width="25%"><img src="../media/styles/147.jpg" width="100%"><br><sub><b>147. Rotoscope Line Boil</b></sub></td><td align="center" width="25%"><img src="../media/styles/148.jpg" width="100%"><br><sub><b>148. Cutout Animation (Jointed Paper, 12 fps)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/149.jpg" width="100%"><br><sub><b>149. Whiteboard Marker Doodle</b></sub></td><td align="center" width="25%"><img src="../media/styles/150.jpg" width="100%"><br><sub><b>150. Motion Graphics Gradient Flat</b></sub></td><td align="center" width="25%"><img src="../media/styles/151.jpg" width="100%"><br><sub><b>151. Sand Animation (Backlit)</b></sub></td><td align="center" width="25%"><img src="../media/styles/152.jpg" width="100%"><br><sub><b>152. Rough Sketch Digital (Scribble Lines)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/153.jpg" width="100%"><br><sub><b>153. Painterly Storybook 3D (Canvas Weave)</b></sub></td><td align="center" width="25%"><img src="../media/styles/154.jpg" width="100%"><br><sub><b>154. HD-2D (Pixel Sprites, Tilt-Shift)</b></sub></td><td align="center" width="25%"><img src="../media/styles/155.jpg" width="100%"><br><sub><b>155. Modern Pixel (Dithered Glow)</b></sub></td><td align="center" width="25%"><img src="../media/styles/156.jpg" width="100%"><br><sub><b>156. PS1 Wobble (32-bit Low-Poly)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/157.jpg" width="100%"><br><sub><b>157. 1-Bit Dither (Monochrome)</b></sub></td><td align="center" width="25%"><img src="../media/styles/158.jpg" width="100%"><br><sub><b>158. Deep-Fried Meme</b></sub></td><td align="center" width="25%"><img src="../media/styles/159.jpg" width="100%"><br><sub><b>159. Liminal Office (Yellow Rooms)</b></sub></td><td align="center" width="25%"><img src="../media/styles/160.jpg" width="100%"><br><sub><b>160. Lo-fi Night Study</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/161.jpg" width="100%"><br><sub><b>161. Dark Fantasy Ruins (Painterly Fog)</b></sub></td><td align="center" width="25%"><img src="../media/styles/162.jpg" width="100%"><br><sub><b>162. Hand-Painted Fantasy MMO</b></sub></td><td align="center" width="25%"><img src="../media/styles/163.jpg" width="100%"><br><sub><b>163. Cozy Pixel Farm (16-bit)</b></sub></td><td align="center" width="25%"><img src="../media/styles/164.jpg" width="100%"><br><sub><b>164. De Stijl &amp; Suprematism</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/165.jpg" width="100%"><br><sub><b>165. Surrealism (Dream Desert)</b></sub></td><td align="center" width="25%"><img src="../media/styles/166.jpg" width="100%"><br><sub><b>166. Abstract Expressionism Drip</b></sub></td><td align="center" width="25%"><img src="../media/styles/167.jpg" width="100%"><br><sub><b>167. Baroque Chiaroscuro</b></sub></td><td align="center" width="25%"><img src="../media/styles/168.jpg" width="100%"><br><sub><b>168. Rococo Pastel</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/169.jpg" width="100%"><br><sub><b>169. Matisse Cut-Outs</b></sub></td><td align="center" width="25%"><img src="../media/styles/170.jpg" width="100%"><br><sub><b>170. Celtic Knotwork</b></sub></td><td align="center" width="25%"><img src="../media/styles/171.jpg" width="100%"><br><sub><b>171. Islamic Geometric (Zellige / Iznik)</b></sub></td><td align="center" width="25%"><img src="../media/styles/172.jpg" width="100%"><br><sub><b>172. Shan Shui Ink Landscape</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/173.jpg" width="100%"><br><sub><b>173. Chinese Paper-Cut &amp; Lanterns</b></sub></td><td align="center" width="25%"><img src="../media/styles/174.jpg" width="100%"><br><sub><b>174. Kintsugi Gold Repair</b></sub></td><td align="center" width="25%"><img src="../media/styles/175.jpg" width="100%"><br><sub><b>175. Manga Screentone</b></sub></td><td align="center" width="25%"><img src="../media/styles/176.jpg" width="100%"><br><sub><b>176. Calavera &amp; Papel Picado</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/177.jpg" width="100%"><br><sub><b>177. Kente Strip Weave</b></sub></td><td align="center" width="25%"><img src="../media/styles/178.jpg" width="100%"><br><sub><b>178. Ndebele Geometric</b></sub></td><td align="center" width="25%"><img src="../media/styles/179.jpg" width="100%"><br><sub><b>179. Mudcloth (Bogolan)</b></sub></td><td align="center" width="25%"><img src="../media/styles/180.jpg" width="100%"><br><sub><b>180. Khokhloma &amp; Matryoshka</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/181.jpg" width="100%"><br><sub><b>181. Dala Horse (Scandinavian Folk)</b></sub></td><td align="center" width="25%"><img src="../media/styles/182.jpg" width="100%"><br><sub><b>182. Pictogram (Isotype Wayfinding)</b></sub></td><td align="center" width="25%"><img src="../media/styles/183.jpg" width="100%"><br><sub><b>183. Wayang Kulit Shadow Puppet</b></sub></td><td align="center" width="25%"><img src="../media/styles/184.jpg" width="100%"><br><sub><b>184. Pattachitra (Odisha)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/185.jpg" width="100%"><br><sub><b>185. Pattachitra: Krishna Leela</b></sub></td><td align="center" width="25%"><img src="../media/styles/186.jpg" width="100%"><br><sub><b>186. Raghurajpur Palm-Leaf &amp; Mural</b></sub></td><td align="center" width="25%"><img src="../media/styles/187.jpg" width="100%"><br><sub><b>187. Pipili Applique</b></sub></td><td align="center" width="25%"><img src="../media/styles/188.jpg" width="100%"><br><sub><b>188. Sambalpuri &amp; Bandha Ikat</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/189.jpg" width="100%"><br><sub><b>189. Bomkai / Khandua / Berhampuri Silk</b></sub></td><td align="center" width="25%"><img src="../media/styles/190.jpg" width="100%"><br><sub><b>190. Kotpad &amp; Tussar Natural Dye</b></sub></td><td align="center" width="25%"><img src="../media/styles/191.jpg" width="100%"><br><sub><b>191. Dongria Kandha Shawl</b></sub></td><td align="center" width="25%"><img src="../media/styles/192.jpg" width="100%"><br><sub><b>192. Metalwork (Dhokra / Brass / Copper / Iron)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/193.jpg" width="100%"><br><sub><b>193. Flexible Brass Fish</b></sub></td><td align="center" width="25%"><img src="../media/styles/194.jpg" width="100%"><br><sub><b>194. Ganjapa Round Cards</b></sub></td><td align="center" width="25%"><img src="../media/styles/195.jpg" width="100%"><br><sub><b>195. Rice-Paste Floor Art (Jhoti / Muruja / Kolam / Rangoli)</b></sub></td><td align="center" width="25%"><img src="../media/styles/196.jpg" width="100%"><br><sub><b>196. Sand &amp; Grass Weave</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/197.jpg" width="100%"><br><sub><b>197. Stone Carving (Konark / Kalinga / Nilgiri)</b></sub></td><td align="center" width="25%"><img src="../media/styles/198.jpg" width="100%"><br><sub><b>198. Wood &amp; Horn Carving</b></sub></td><td align="center" width="25%"><img src="../media/styles/199.jpg" width="100%"><br><sub><b>199. Lacquer &amp; Wooden Toys</b></sub></td><td align="center" width="25%"><img src="../media/styles/200.jpg" width="100%"><br><sub><b>200. Papier-Mache Mask</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/201.jpg" width="100%"><br><sub><b>201. Rath Yatra Chariot</b></sub></td><td align="center" width="25%"><img src="../media/styles/202.jpg" width="100%"><br><sub><b>202. Kuwahara Oil Smear</b></sub></td><td align="center" width="25%"><img src="../media/styles/203.jpg" width="100%"><br><sub><b>203. Crosshatch by Light</b></sub></td><td align="center" width="25%"><img src="../media/styles/204.jpg" width="100%"><br><sub><b>204. Stipple Engraving</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/205.jpg" width="100%"><br><sub><b>205. Anaglyph 3D Red-Cyan</b></sub></td><td align="center" width="25%"><img src="../media/styles/206.jpg" width="100%"><br><sub><b>206. Datamosh Smear</b></sub></td><td align="center" width="25%"><img src="../media/styles/207.jpg" width="100%"><br><sub><b>207. RGB Chromatic Split</b></sub></td><td align="center" width="25%"><img src="../media/styles/208.jpg" width="100%"><br><sub><b>208. Scanline CRT Curvature</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/209.jpg" width="100%"><br><sub><b>209. Dreamcast / N64 Bilinear Smear</b></sub></td><td align="center" width="25%"><img src="../media/styles/210.jpg" width="100%"><br><sub><b>210. Matcap Clay Sculpt</b></sub></td><td align="center" width="25%"><img src="../media/styles/211.jpg" width="100%"><br><sub><b>211. Gooch Technical Shading</b></sub></td><td align="center" width="25%"><img src="../media/styles/212.jpg" width="100%"><br><sub><b>212. Rim-Lit Silhouette</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/213.jpg" width="100%"><br><sub><b>213. Force Field Hex Shield</b></sub></td><td align="center" width="25%"><img src="../media/styles/214.jpg" width="100%"><br><sub><b>214. 3D Dissolve Burn</b></sub></td><td align="center" width="25%"><img src="../media/styles/215.jpg" width="100%"><br><sub><b>215. Stylized Fire</b></sub></td><td align="center" width="25%"><img src="../media/styles/216.jpg" width="100%"><br><sub><b>216. Stencil Impossible Cube</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/217.jpg" width="100%"><br><sub><b>217. Pointillism Screen</b></sub></td><td align="center" width="25%"><img src="../media/styles/218.jpg" width="100%"><br><sub><b>218. Stylized Waterfall Flow</b></sub></td><td align="center" width="25%"><img src="../media/styles/219.jpg" width="100%"><br><sub><b>219. Interactive Snow</b></sub></td><td align="center" width="25%"><img src="../media/styles/220.jpg" width="100%"><br><sub><b>220. Volumetric God Rays</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/221.jpg" width="100%"><br><sub><b>221. Caustic Floor Light</b></sub></td><td align="center" width="25%"><img src="../media/styles/222.jpg" width="100%"><br><sub><b>222. Dithered Transparency Fade</b></sub></td><td align="center" width="25%"><img src="../media/styles/223.jpg" width="100%"><br><sub><b>223. Depth-of-Field Bokeh</b></sub></td><td align="center" width="25%"><img src="../media/styles/224.jpg" width="100%"><br><sub><b>224. Underwater Tint</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/225.jpg" width="100%"><br><sub><b>225. Light Painting Long Exposure</b></sub></td><td align="center" width="25%"><img src="../media/styles/226.jpg" width="100%"><br><sub><b>226. Night Vision Green</b></sub></td><td align="center" width="25%"><img src="../media/styles/227.jpg" width="100%"><br><sub><b>227. Scale2x Pixel Smoothing</b></sub></td><td align="center" width="25%"><img src="../media/styles/228.jpg" width="100%"><br><sub><b>228. Mandala Kaleidoscope</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/229.jpg" width="100%"><br><sub><b>229. Lite-Brite Pegboard</b></sub></td><td align="center" width="25%"><img src="../media/styles/230.jpg" width="100%"><br><sub><b>230. Anamorphic Lens Flare</b></sub></td><td align="center" width="25%"><img src="../media/styles/231.jpg" width="100%"><br><sub><b>231. Cross-Processed Film</b></sub></td><td align="center" width="25%"><img src="../media/styles/232.jpg" width="100%"><br><sub><b>232. Pixel Sort Glitch</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/233.jpg" width="100%"><br><sub><b>233. Terragen Haze Landscape</b></sub></td><td align="center" width="25%"><img src="../media/styles/234.jpg" width="100%"><br><sub><b>234. Pictorialism Soft Focus</b></sub></td><td align="center" width="25%"><img src="../media/styles/235.jpg" width="100%"><br><sub><b>235. Threshold Ink Cutoff</b></sub></td><td align="center" width="25%"><img src="../media/styles/236.jpg" width="100%"><br><sub><b>236. Silver Plate Relief</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/237.jpg" width="100%"><br><sub><b>237. Gold Foil Emboss</b></sub></td><td align="center" width="25%"><img src="../media/styles/238.jpg" width="100%"><br><sub><b>238. Lumen Print Solarized</b></sub></td><td align="center" width="25%"><img src="../media/styles/239.jpg" width="100%"><br><sub><b>239. Connected Dots Network</b></sub></td><td align="center" width="25%"><img src="../media/styles/240.jpg" width="100%"><br><sub><b>240. Displaced Rings</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/241.jpg" width="100%"><br><sub><b>241. Swirl Whirlpool</b></sub></td><td align="center" width="25%"><img src="../media/styles/242.jpg" width="100%"><br><sub><b>242. Glowing Particle Grid</b></sub></td><td align="center" width="25%"><img src="../media/styles/243.jpg" width="100%"><br><sub><b>243. Signal Rot Failing Scan</b></sub></td><td align="center" width="25%"><img src="../media/styles/244.jpg" width="100%"><br><sub><b>244. Sobel Edge Trace</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/245.jpg" width="100%"><br><sub><b>245. Neon Edge Trace</b></sub></td><td align="center" width="25%"><img src="../media/styles/246.jpg" width="100%"><br><sub><b>246. Pen Plotter Hatch</b></sub></td><td align="center" width="25%"><img src="../media/styles/247.jpg" width="100%"><br><sub><b>247. Plotter Spiral Line</b></sub></td><td align="center" width="25%"><img src="../media/styles/248.jpg" width="100%"><br><sub><b>248. Squiggle Scanline Plot</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/249.jpg" width="100%"><br><sub><b>249. Neon Vice Sunset (Miami Crime-Caper)</b></sub></td><td align="center" width="25%"><img src="../media/styles/250.jpg" width="100%"><br><sub><b>250. Kolam Pulli Dot Loops (Rice-Flour)</b></sub></td><td align="center" width="25%"><img src="../media/styles/251.jpg" width="100%"><br><sub><b>251. Blob Tracking Boxes</b></sub></td><td align="center" width="25%"><img src="../media/styles/252.jpg" width="100%"><br><sub><b>252. Red Marker Annotations</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/253.jpg" width="100%"><br><sub><b>253. Morphological Erosion</b></sub></td><td align="center" width="25%"><img src="../media/styles/254.jpg" width="100%"><br><sub><b>254. Tone Pattern Replace</b></sub></td><td align="center" width="25%"><img src="../media/styles/255.jpg" width="100%"><br><sub><b>255. Gaussian Splat Scan</b></sub></td><td align="center" width="25%"><img src="../media/styles/256.jpg" width="100%"><br><sub><b>256. Urban Sketch</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/257.jpg" width="100%"><br><sub><b>257. Pen Plotter</b></sub></td><td align="center" width="25%"><img src="../media/styles/258.jpg" width="100%"><br><sub><b>258. Oscilloscope Math</b></sub></td><td align="center" width="25%"><img src="../media/styles/259.jpg" width="100%"><br><sub><b>259. Flow-field Wind Lines</b></sub></td><td align="center" width="25%"><img src="../media/styles/260.jpg" width="100%"><br><sub><b>260. Firefly Pointillism</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/261.jpg" width="100%"><br><sub><b>261. Radar Sweep</b></sub></td><td align="center" width="25%"><img src="../media/styles/262.jpg" width="100%"><br><sub><b>262. Paper Lantern</b></sub></td><td align="center" width="25%"><img src="../media/styles/263.jpg" width="100%"><br><sub><b>263. Isometric Picture Book</b></sub></td><td align="center" width="25%"><img src="../media/styles/264.jpg" width="100%"><br><sub><b>264. Midcentury Toon (UPA)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/265.jpg" width="100%"><br><sub><b>265. Sci-fi Toon Cel</b></sub></td><td align="center" width="25%"><img src="../media/styles/266.jpg" width="100%"><br><sub><b>266. Marker Paper</b></sub></td><td align="center" width="25%"><img src="../media/styles/267.jpg" width="100%"><br><sub><b>267. iPad Sketch Line</b></sub></td><td align="center" width="25%"><img src="../media/styles/268.jpg" width="100%"><br><sub><b>268. Sketchnote Boxes</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/269.jpg" width="100%"><br><sub><b>269. Stick Explainer</b></sub></td><td align="center" width="25%"><img src="../media/styles/270.jpg" width="100%"><br><sub><b>270. Telestrator Chalk Marks</b></sub></td><td align="center" width="25%"><img src="../media/styles/271.jpg" width="100%"><br><sub><b>271. White Model Grey-Box</b></sub></td><td align="center" width="25%"><img src="../media/styles/272.jpg" width="100%"><br><sub><b>272. Teardown Exploded View</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/273.jpg" width="100%"><br><sub><b>273. Precise Mechanism Steel</b></sub></td><td align="center" width="25%"><img src="../media/styles/274.jpg" width="100%"><br><sub><b>274. Transit Map Lines</b></sub></td><td align="center" width="25%"><img src="../media/styles/275.jpg" width="100%"><br><sub><b>275. Map Explainer Parchment</b></sub></td><td align="center" width="25%"><img src="../media/styles/276.jpg" width="100%"><br><sub><b>276. Satellite Briefing</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/277.jpg" width="100%"><br><sub><b>277. Hologram HUD Planes</b></sub></td><td align="center" width="25%"><img src="../media/styles/278.jpg" width="100%"><br><sub><b>278. Neon Tube Signs</b></sub></td><td align="center" width="25%"><img src="../media/styles/279.jpg" width="100%"><br><sub><b>279. Isometric Infographic</b></sub></td><td align="center" width="25%"><img src="../media/styles/280.jpg" width="100%"><br><sub><b>280. Dataviz Bars and Dots</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/281.jpg" width="100%"><br><sub><b>281. Swiss Motion Red Grid</b></sub></td><td align="center" width="25%"><img src="../media/styles/282.jpg" width="100%"><br><sub><b>282. Text Flash Cuts</b></sub></td><td align="center" width="25%"><img src="../media/styles/283.jpg" width="100%"><br><sub><b>283. Kino Montage Diagonal</b></sub></td><td align="center" width="25%"><img src="../media/styles/284.jpg" width="100%"><br><sub><b>284. City Symphony Montage</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/285.jpg" width="100%"><br><sub><b>285. Silhouette Rhythm Bands</b></sub></td><td align="center" width="25%"><img src="../media/styles/286.jpg" width="100%"><br><sub><b>286. Printed Long Take</b></sub></td><td align="center" width="25%"><img src="../media/styles/287.jpg" width="100%"><br><sub><b>287. Vintage Collage Cut-Outs</b></sub></td><td align="center" width="25%"><img src="../media/styles/288.jpg" width="100%"><br><sub><b>288. Dark Documentary</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/289.jpg" width="100%"><br><sub><b>289. Dark Keynote Stage</b></sub></td><td align="center" width="25%"><img src="../media/styles/290.jpg" width="100%"><br><sub><b>290. Game Show Stage</b></sub></td><td align="center" width="25%"><img src="../media/styles/291.jpg" width="100%"><br><sub><b>291. Visual Investigation Corkboard</b></sub></td><td align="center" width="25%"><img src="../media/styles/292.jpg" width="100%"><br><sub><b>292. Halftone Dossier</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/293.jpg" width="100%"><br><sub><b>293. Hardcore Info Diagram</b></sub></td><td align="center" width="25%"><img src="../media/styles/294.jpg" width="100%"><br><sub><b>294. Comic History Panel</b></sub></td><td align="center" width="25%"><img src="../media/styles/295.jpg" width="100%"><br><sub><b>295. News Ticker Package</b></sub></td><td align="center" width="25%"><img src="../media/styles/296.jpg" width="100%"><br><sub><b>296. Briefing Board Slides</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/297.jpg" width="100%"><br><sub><b>297. Assembly Line Diagram</b></sub></td><td align="center" width="25%"><img src="../media/styles/298.jpg" width="100%"><br><sub><b>298. Archive Light Table</b></sub></td><td align="center" width="25%"><img src="../media/styles/299.jpg" width="100%"><br><sub><b>299. Pip Simulation Petri</b></sub></td><td align="center" width="25%"><img src="../media/styles/300.jpg" width="100%"><br><sub><b>300. Living Screencast UI</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/301.jpg" width="100%"><br><sub><b>301. Desktop Flythrough</b></sub></td><td align="center" width="25%"><img src="../media/styles/302.jpg" width="100%"><br><sub><b>302. Flat Space Explainer</b></sub></td><td align="center" width="25%"><img src="../media/styles/303.jpg" width="100%"><br><sub><b>303. Microgame Bold Screens</b></sub></td><td align="center" width="25%"><img src="../media/styles/304.jpg" width="100%"><br><sub><b>304. Crayon Storybook</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/305.jpg" width="100%"><br><sub><b>305. Cyanotype Print</b></sub></td><td align="center" width="25%"><img src="../media/styles/306.jpg" width="100%"><br><sub><b>306. Albumen and Bromoil Sepia</b></sub></td><td align="center" width="25%"><img src="../media/styles/307.jpg" width="100%"><br><sub><b>307. Chromolithograph</b></sub></td><td align="center" width="25%"><img src="../media/styles/308.jpg" width="100%"><br><sub><b>308. Aquatint Tone Plate</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/309.jpg" width="100%"><br><sub><b>309. Gyotaku Fish Print</b></sub></td><td align="center" width="25%"><img src="../media/styles/310.jpg" width="100%"><br><sub><b>310. Suminagashi Marbling</b></sub></td><td align="center" width="25%"><img src="../media/styles/311.jpg" width="100%"><br><sub><b>311. Shibori Indigo Resist</b></sub></td><td align="center" width="25%"><img src="../media/styles/312.jpg" width="100%"><br><sub><b>312. Mokume-gane Wood Metal</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/313.jpg" width="100%"><br><sub><b>313. Scrimshaw on Ivory</b></sub></td><td align="center" width="25%"><img src="../media/styles/314.jpg" width="100%"><br><sub><b>314. Herbarium Plate</b></sub></td><td align="center" width="25%"><img src="../media/styles/315.jpg" width="100%"><br><sub><b>315. Encaustic Wax</b></sub></td><td align="center" width="25%"><img src="../media/styles/316.jpg" width="100%"><br><sub><b>316. Alcohol Ink Bloom</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/317.jpg" width="100%"><br><sub><b>317. Blacklight Velvet</b></sub></td><td align="center" width="25%"><img src="../media/styles/318.jpg" width="100%"><br><sub><b>318. Photogram Luminogram</b></sub></td><td align="center" width="25%"><img src="../media/styles/319.jpg" width="100%"><br><sub><b>319. Autochrome Dufaycolor</b></sub></td><td align="center" width="25%"><img src="../media/styles/320.jpg" width="100%"><br><sub><b>320. Faded Polaroid Frame</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/321.jpg" width="100%"><br><sub><b>321. Carnival Glass</b></sub></td><td align="center" width="25%"><img src="../media/styles/322.jpg" width="100%"><br><sub><b>322. Cibulak Blue Onion Porcelain</b></sub></td><td align="center" width="25%"><img src="../media/styles/323.jpg" width="100%"><br><sub><b>323. Vitreous Enamel</b></sub></td><td align="center" width="25%"><img src="../media/styles/324.jpg" width="100%"><br><sub><b>324. Palekh Black Lacquer</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/325.jpg" width="100%"><br><sub><b>325. Fayum Encaustic Portrait</b></sub></td><td align="center" width="25%"><img src="../media/styles/326.jpg" width="100%"><br><sub><b>326. Illuminated Manuscript Page</b></sub></td><td align="center" width="25%"><img src="../media/styles/327.jpg" width="100%"><br><sub><b>327. Inuit Soapstone Carving</b></sub></td><td align="center" width="25%"><img src="../media/styles/328.jpg" width="100%"><br><sub><b>328. Pacific Northwest Formline</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/329.jpg" width="100%"><br><sub><b>329. Samoan Tatau Pattern</b></sub></td><td align="center" width="25%"><img src="../media/styles/330.jpg" width="100%"><br><sub><b>330. Dayak Hornbill Spirals</b></sub></td><td align="center" width="25%"><img src="../media/styles/331.jpg" width="100%"><br><sub><b>331. Chicano Mural</b></sub></td><td align="center" width="25%"><img src="../media/styles/332.jpg" width="100%"><br><sub><b>332. Harlem Renaissance Flat</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/333.jpg" width="100%"><br><sub><b>333. Divisionism Strokes</b></sub></td><td align="center" width="25%"><img src="../media/styles/334.jpg" width="100%"><br><sub><b>334. Futurism Motion Ghosts</b></sub></td><td align="center" width="25%"><img src="../media/styles/335.jpg" width="100%"><br><sub><b>335. Analytic Cubism</b></sub></td><td align="center" width="25%"><img src="../media/styles/336.jpg" width="100%"><br><sub><b>336. Dada Ransom Collage</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/337.jpg" width="100%"><br><sub><b>337. Color Field Rothko</b></sub></td><td align="center" width="25%"><img src="../media/styles/338.jpg" width="100%"><br><sub><b>338. Pollock Drip Action</b></sub></td><td align="center" width="25%"><img src="../media/styles/339.jpg" width="100%"><br><sub><b>339. Neoclassical Marble</b></sub></td><td align="center" width="25%"><img src="../media/styles/340.jpg" width="100%"><br><sub><b>340. Renaissance Sfumato</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/341.jpg" width="100%"><br><sub><b>341. Art Brut Outsider</b></sub></td><td align="center" width="25%"><img src="../media/styles/342.jpg" width="100%"><br><sub><b>342. Googie Space Age</b></sub></td><td align="center" width="25%"><img src="../media/styles/343.jpg" width="100%"><br><sub><b>343. Afrofuturist Gold</b></sub></td><td align="center" width="25%"><img src="../media/styles/344.jpg" width="100%"><br><sub><b>344. Zentangle Ink Patterns</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/345.jpg" width="100%"><br><sub><b>345. Knolling Flat Lay</b></sub></td><td align="center" width="25%"><img src="../media/styles/346.jpg" width="100%"><br><sub><b>346. Die-Cut Sticker Sheet</b></sub></td><td align="center" width="25%"><img src="../media/styles/347.jpg" width="100%"><br><sub><b>347. Character Design Sheet</b></sub></td><td align="center" width="25%"><img src="../media/styles/348.jpg" width="100%"><br><sub><b>348. Papercraft Shadow Box</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/349.jpg" width="100%"><br><sub><b>349. Pebble Art</b></sub></td><td align="center" width="25%"><img src="../media/styles/350.jpg" width="100%"><br><sub><b>350. Long Exposure Trails</b></sub></td><td align="center" width="25%"><img src="../media/styles/351.jpg" width="100%"><br><sub><b>351. Macro Lens Bokeh</b></sub></td><td align="center" width="25%"><img src="../media/styles/352.jpg" width="100%"><br><sub><b>352. Double Exposure</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/353.jpg" width="100%"><br><sub><b>353. Neo-Baroque Gold</b></sub></td><td align="center" width="25%"><img src="../media/styles/354.jpg" width="100%"><br><sub><b>354. Aboriginal Dot Painting</b></sub></td><td align="center" width="25%"><img src="../media/styles/355.jpg" width="100%"><br><sub><b>355. Maori Koru and Tukutuku</b></sub></td><td align="center" width="25%"><img src="../media/styles/356.jpg" width="100%"><br><sub><b>356. Navajo Stepped Weave</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/357.jpg" width="100%"><br><sub><b>357. Haida Totem Carving</b></sub></td><td align="center" width="25%"><img src="../media/styles/358.jpg" width="100%"><br><sub><b>358. Andean Aguayo Stripes</b></sub></td><td align="center" width="25%"><img src="../media/styles/359.jpg" width="100%"><br><sub><b>359. Huichol Yarn Painting</b></sub></td><td align="center" width="25%"><img src="../media/styles/360.jpg" width="100%"><br><sub><b>360. Otomi Embroidery Animals</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/361.jpg" width="100%"><br><sub><b>361. Mola Layered Appliqué</b></sub></td><td align="center" width="25%"><img src="../media/styles/362.jpg" width="100%"><br><sub><b>362. Talavera Tile</b></sub></td><td align="center" width="25%"><img src="../media/styles/363.jpg" width="100%"><br><sub><b>363. Azulejo Blue Panels</b></sub></td><td align="center" width="25%"><img src="../media/styles/364.jpg" width="100%"><br><sub><b>364. Persian Carpet Medallion</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/365.jpg" width="100%"><br><sub><b>365. Ebru Marbling</b></sub></td><td align="center" width="25%"><img src="../media/styles/366.jpg" width="100%"><br><sub><b>366. Arabic Calligraphy Flourish</b></sub></td><td align="center" width="25%"><img src="../media/styles/367.jpg" width="100%"><br><sub><b>367. Javanese Batik Wax-Resist</b></sub></td><td align="center" width="25%"><img src="../media/styles/368.jpg" width="100%"><br><sub><b>368. Central Asian Ikat</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/369.jpg" width="100%"><br><sub><b>369. Suzani Embroidery</b></sub></td><td align="center" width="25%"><img src="../media/styles/370.jpg" width="100%"><br><sub><b>370. Hmong Paj Ntaub</b></sub></td><td align="center" width="25%"><img src="../media/styles/371.jpg" width="100%"><br><sub><b>371. Lai Thai Gold Flames</b></sub></td><td align="center" width="25%"><img src="../media/styles/372.jpg" width="100%"><br><sub><b>372. Balinese Village Painting</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/373.jpg" width="100%"><br><sub><b>373. Korean Minhwa on Hanji</b></sub></td><td align="center" width="25%"><img src="../media/styles/374.jpg" width="100%"><br><sub><b>374. Zen Ensō Brush Circle</b></sub></td><td align="center" width="25%"><img src="../media/styles/375.jpg" width="100%"><br><sub><b>375. Nihonga Mineral Pigment</b></sub></td><td align="center" width="25%"><img src="../media/styles/376.jpg" width="100%"><br><sub><b>376. Edo Kiriko Cut Glass</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/377.jpg" width="100%"><br><sub><b>377. Cloisonné Enamel</b></sub></td><td align="center" width="25%"><img src="../media/styles/378.jpg" width="100%"><br><sub><b>378. Dunhuang Cave Mural</b></sub></td><td align="center" width="25%"><img src="../media/styles/379.jpg" width="100%"><br><sub><b>379. Tibetan Sand Mandala</b></sub></td><td align="center" width="25%"><img src="../media/styles/380.jpg" width="100%"><br><sub><b>380. Coptic Icon Panel</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/381.jpg" width="100%"><br><sub><b>381. Benin Bronze Relief</b></sub></td><td align="center" width="25%"><img src="../media/styles/382.jpg" width="100%"><br><sub><b>382. Adinkra Stamp Symbols</b></sub></td><td align="center" width="25%"><img src="../media/styles/383.jpg" width="100%"><br><sub><b>383. Berber Rug Diamonds</b></sub></td><td align="center" width="25%"><img src="../media/styles/384.jpg" width="100%"><br><sub><b>384. Maasai Beadwork</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/385.jpg" width="100%"><br><sub><b>385. Shipibo Kené Labyrinth</b></sub></td><td align="center" width="25%"><img src="../media/styles/386.jpg" width="100%"><br><sub><b>386. Inca Precision Stonework</b></sub></td><td align="center" width="25%"><img src="../media/styles/387.jpg" width="100%"><br><sub><b>387. Gzhel Blue-White Ceramic</b></sub></td><td align="center" width="25%"><img src="../media/styles/388.jpg" width="100%"><br><sub><b>388. Pysanky Wax-Resist Eggs</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/389.jpg" width="100%"><br><sub><b>389. Pennsylvania Dutch Hex Signs</b></sub></td><td align="center" width="25%"><img src="../media/styles/390.jpg" width="100%"><br><sub><b>390. Rosemaling Folk Painting</b></sub></td><td align="center" width="25%"><img src="../media/styles/391.jpg" width="100%"><br><sub><b>391. Viking Runestone Knotwork</b></sub></td><td align="center" width="25%"><img src="../media/styles/392.jpg" width="100%"><br><sub><b>392. Cel-Shaded Anime Open World</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/393.jpg" width="100%"><br><sub><b>393. Spider-Verse Halftone Offset</b></sub></td><td align="center" width="25%"><img src="../media/styles/394.jpg" width="100%"><br><sub><b>394. Borderlands Ink Cel</b></sub></td><td align="center" width="25%"><img src="../media/styles/395.jpg" width="100%"><br><sub><b>395. Okami Sumi-e Game</b></sub></td><td align="center" width="25%"><img src="../media/styles/396.jpg" width="100%"><br><sub><b>396. Journey Sand Dunes</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/397.jpg" width="100%"><br><sub><b>397. Monument Valley Geometry</b></sub></td><td align="center" width="25%"><img src="../media/styles/398.jpg" width="100%"><br><sub><b>398. Limbo Silhouette Noir</b></sub></td><td align="center" width="25%"><img src="../media/styles/399.jpg" width="100%"><br><sub><b>399. Hyper Light Neon Pixel</b></sub></td><td align="center" width="25%"><img src="../media/styles/400.jpg" width="100%"><br><sub><b>400. Tron Legacy Grid</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/401.jpg" width="100%"><br><sub><b>401. Block World Voxel Textured</b></sub></td><td align="center" width="25%"><img src="../media/styles/402.jpg" width="100%"><br><sub><b>402. Cartoon Realism Battle</b></sub></td><td align="center" width="25%"><img src="../media/styles/403.jpg" width="100%"><br><sub><b>403. Painterly Smudge Portrait</b></sub></td><td align="center" width="25%"><img src="../media/styles/404.jpg" width="100%"><br><sub><b>404. Hero Shooter Flat Neon</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/405.jpg" width="100%"><br><sub><b>405. Wes Anderson Symmetry</b></sub></td><td align="center" width="25%"><img src="../media/styles/406.jpg" width="100%"><br><sub><b>406. Technicolor Three-Strip</b></sub></td><td align="center" width="25%"><img src="../media/styles/407.jpg" width="100%"><br><sub><b>407. Super 8 Home Movie</b></sub></td><td align="center" width="25%"><img src="../media/styles/408.jpg" width="100%"><br><sub><b>408. Found Footage Camcorder</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/409.jpg" width="100%"><br><sub><b>409. Analog Horror Broadcast</b></sub></td><td align="center" width="25%"><img src="../media/styles/410.jpg" width="100%"><br><sub><b>410. Ghibli Painted Meadow</b></sub></td><td align="center" width="25%"><img src="../media/styles/411.jpg" width="100%"><br><sub><b>411. Retro Space Opera Pulp</b></sub></td><td align="center" width="25%"><img src="../media/styles/412.jpg" width="100%"><br><sub><b>412. Y2K Webcore Chrome Bubbles</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/413.jpg" width="100%"><br><sub><b>413. Frutiger Aero Nature</b></sub></td><td align="center" width="25%"><img src="../media/styles/414.jpg" width="100%"><br><sub><b>414. Brain Rot Maximalism</b></sub></td><td align="center" width="25%"><img src="../media/styles/415.jpg" width="100%"><br><sub><b>415. Weirdcore Liminal Pool</b></sub></td><td align="center" width="25%"><img src="../media/styles/416.jpg" width="100%"><br><sub><b>416. Cyber Sigilism Chrome</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/417.jpg" width="100%"><br><sub><b>417. Blokecore Fabric Kit</b></sub></td><td align="center" width="25%"><img src="../media/styles/418.jpg" width="100%"><br><sub><b>418. Aeriform Soft AI Gradients</b></sub></td><td align="center" width="25%"><img src="../media/styles/419.jpg" width="100%"><br><sub><b>419. Claymorphism Soft Plastic</b></sub></td><td align="center" width="25%"><img src="../media/styles/420.jpg" width="100%"><br><sub><b>420. Voxel Diorama Tilt-Shift</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/421.jpg" width="100%"><br><sub><b>421. NeRF Dream Fog</b></sub></td><td align="center" width="25%"><img src="../media/styles/422.jpg" width="100%"><br><sub><b>422. Hyperreal AI Video Drift</b></sub></td><td align="center" width="25%"><img src="../media/styles/423.jpg" width="100%"><br><sub><b>423. Plush Velvet Squish</b></sub></td><td align="center" width="25%"><img src="../media/styles/424.jpg" width="100%"><br><sub><b>424. Xerox Photocopy Zine</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/425.jpg" width="100%"><br><sub><b>425. Bubble Letter Pop</b></sub></td><td align="center" width="25%"><img src="../media/styles/426.jpg" width="100%"><br><sub><b>426. Organic Earth Texture</b></sub></td><td align="center" width="25%"><img src="../media/styles/427.jpg" width="100%"><br><sub><b>427. Retro Hardware Glow</b></sub></td><td align="center" width="25%"><img src="../media/styles/428.jpg" width="100%"><br><sub><b>428. Lo-fi Girl Window Room</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/429.jpg" width="100%"><br><sub><b>429. Dymaxion Fuller Map</b></sub></td><td align="center" width="25%"><img src="../media/styles/430.jpg" width="100%"><br><sub><b>430. Nautical Chart</b></sub></td><td align="center" width="25%"><img src="../media/styles/431.jpg" width="100%"><br><sub><b>431. Star Atlas Planisphere</b></sub></td><td align="center" width="25%"><img src="../media/styles/432.jpg" width="100%"><br><sub><b>432. Anatomical Illustration</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/433.jpg" width="100%"><br><sub><b>433. Botanical Plate</b></sub></td><td align="center" width="25%"><img src="../media/styles/434.jpg" width="100%"><br><sub><b>434. Entomology Drawer</b></sub></td><td align="center" width="25%"><img src="../media/styles/435.jpg" width="100%"><br><sub><b>435. Patent Drawing</b></sub></td><td align="center" width="25%"><img src="../media/styles/436.jpg" width="100%"><br><sub><b>436. Technical Manual Isometric</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/437.jpg" width="100%"><br><sub><b>437. Flat-Pack Instruction Manual</b></sub></td><td align="center" width="25%"><img src="../media/styles/438.jpg" width="100%"><br><sub><b>438. Punch Card Mainframe</b></sub></td><td align="center" width="25%"><img src="../media/styles/439.jpg" width="100%"><br><sub><b>439. Amiga Workbench Four-Colour</b></sub></td><td align="center" width="25%"><img src="../media/styles/440.jpg" width="100%"><br><sub><b>440. Commodore 64 Palette</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/441.jpg" width="100%"><br><sub><b>441. ZX Spectrum Attribute Clash</b></sub></td><td align="center" width="25%"><img src="../media/styles/442.jpg" width="100%"><br><sub><b>442. Apple II Hi-Res Artifact</b></sub></td><td align="center" width="25%"><img src="../media/styles/443.jpg" width="100%"><br><sub><b>443. CGA Cyan-Magenta Palette</b></sub></td><td align="center" width="25%"><img src="../media/styles/444.jpg" width="100%"><br><sub><b>444. Vectrex Colour Overlay</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/445.jpg" width="100%"><br><sub><b>445. Laserdisc Cartoon Arcade</b></sub></td><td align="center" width="25%"><img src="../media/styles/446.jpg" width="100%"><br><sub><b>446. Lenticular Holo Card</b></sub></td><td align="center" width="25%"><img src="../media/styles/447.jpg" width="100%"><br><sub><b>447. Terrazzo Chip Speckle</b></sub></td><td align="center" width="25%"><img src="../media/styles/448.jpg" width="100%"><br><sub><b>448. Kandinsky Floating Shapes</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/449.jpg" width="100%"><br><sub><b>449. Liquid Mercury Chrome</b></sub></td><td align="center" width="25%"><img src="../media/styles/450.jpg" width="100%"><br><sub><b>450. Lava Lamp Blobs</b></sub></td><td align="center" width="25%"><img src="../media/styles/451.jpg" width="100%"><br><sub><b>451. Bubble Wrap Plastic</b></sub></td><td align="center" width="25%"><img src="../media/styles/452.jpg" width="100%"><br><sub><b>452. Ice Crystal Facets</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/453.jpg" width="100%"><br><sub><b>453. Lava and Obsidian</b></sub></td><td align="center" width="25%"><img src="../media/styles/454.jpg" width="100%"><br><sub><b>454. Wood Marquetry Inlay</b></sub></td><td align="center" width="25%"><img src="../media/styles/455.jpg" width="100%"><br><sub><b>455. Tooled Leather</b></sub></td><td align="center" width="25%"><img src="../media/styles/456.jpg" width="100%"><br><sub><b>456. Rusted Industrial Decay</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/457.jpg" width="100%"><br><sub><b>457. Neon Noir Rain</b></sub></td><td align="center" width="25%"><img src="../media/styles/458.jpg" width="100%"><br><sub><b>458. Van Gogh Starry Night Swirl</b></sub></td><td align="center" width="25%"><img src="../media/styles/459.jpg" width="100%"><br><sub><b>459. Leonardo Sfumato Chiaroscuro</b></sub></td><td align="center" width="25%"><img src="../media/styles/460.jpg" width="100%"><br><sub><b>460. Michelangelo Sistine Fresco</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/461.jpg" width="100%"><br><sub><b>461. Picasso Cubist Portrait</b></sub></td><td align="center" width="25%"><img src="../media/styles/462.jpg" width="100%"><br><sub><b>462. Monet Water-Lily Dabs</b></sub></td><td align="center" width="25%"><img src="../media/styles/463.jpg" width="100%"><br><sub><b>463. Munch Scream Waves</b></sub></td><td align="center" width="25%"><img src="../media/styles/464.jpg" width="100%"><br><sub><b>464. Klimt Gold Mosaic</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/465.jpg" width="100%"><br><sub><b>465. Warhol Pop Quad Screenprint</b></sub></td><td align="center" width="25%"><img src="../media/styles/466.jpg" width="100%"><br><sub><b>466. Lichtenstein Ben-Day Comic</b></sub></td><td align="center" width="25%"><img src="../media/styles/467.jpg" width="100%"><br><sub><b>467. Haring Bold Dance Lines</b></sub></td><td align="center" width="25%"><img src="../media/styles/468.jpg" width="100%"><br><sub><b>468. Banksy Spray Stencil</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/469.jpg" width="100%"><br><sub><b>469. Cezanne Constructive Facets</b></sub></td><td align="center" width="25%"><img src="../media/styles/470.jpg" width="100%"><br><sub><b>470. Jamini Roy Bold Line Folk</b></sub></td><td align="center" width="25%"><img src="../media/styles/471.jpg" width="100%"><br><sub><b>471. M.F. Husain Bold Horse Strokes</b></sub></td><td align="center" width="25%"><img src="../media/styles/472.jpg" width="100%"><br><sub><b>472. Mucha Art Nouveau Halo</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><img src="../media/styles/473.jpg" width="100%"><br><sub><b>473. Raja Ravi Varma Oil Glow</b></sub></td></tr></table>
