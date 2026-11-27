@@ -74,7 +74,7 @@ Everything is a single HTML file. No build step, no assets to download, no accou
 
 <a href="media/Aurora_Courier_Trailer.mp4"><img src="media/shot2.jpg" alt="Trailer frame" width="49%"></a> <a href="media/Aurora_Courier_Trailer.mp4"><img src="media/shot4.jpg" alt="Trailer frame" width="49%"></a>
 
-The trailer was filmed frame-by-frame from the real game (not mocked up): slow-motion ring approach, a circular wipe into a new dimension, an accelerating style montage that counts up to 473, and a closing card with a cascade of physics-driven lanterns. Full video: [`media/Aurora_Courier_Trailer.mp4`](media/Aurora_Courier_Trailer.mp4).
+The trailer was filmed frame-by-frame from the real game (not mocked up): a slow-motion ring approach, then five ring passes in a row where the ship flies through the gold ring and the new art dimension opens up inside it, followed by an accelerating style montage that counts up to 473, and a closing card with a cascade of physics-driven lanterns. Full video: [`media/Aurora_Courier_Trailer.mp4`](media/Aurora_Courier_Trailer.mp4).
 
 <p align="center"><img src="media/divider.svg" width="100%" alt=""></p>
 
