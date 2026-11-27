@@ -32,6 +32,10 @@
 
 Everything is a single HTML file. No build step, no assets to download, no account.
 
+**Repository description (About):** Carry glowing lanterns across the northern sky — fly through ring portals into 473 art styles. A browser 3D space-flyer in one HTML file, built entirely by Claude Sonnet 5.5.
+
+**Topics:** `game` `browser-game` `html5-game` `webgl` `threejs` `space-flyer` `endless-runner` `arcade` `generative-art` `procedural-audio` `art-styles` `single-file` `ai-generated` `claude`
+
 **Tags:** `game` · `browser-game` · `html5-game` · `webgl` · `threejs` · `3d` · `space-flyer` · `endless-runner` · `arcade` · `generative-art` · `procedural-audio` · `art-styles` · `single-file` · `mobile-friendly` · `gamepad` · `indie` · `ai-generated` · `claude`
 
 > 🤖 **This entire project — the game, all 473 art styles, the procedural music and sound, the cutscenes, the loading screen, the trailer and this README — was built by Claude Sonnet 5.5.**
@@ -451,12 +455,60 @@ cd Aurora-Courier
 # open index.html in any modern browser
 ```
 
-## 🧱 Tech
+## 🧱 Technology
 
-- **Rendering:** [three.js](https://threejs.org/) r128 (WebGL), custom per-style post-processing
-- **Audio:** Web Audio API – fully procedural music and effects
-- **Code:** vanilla JavaScript, one self-contained HTML file
-- **Styles:** data-driven – each style is a compact definition (palette, lighting, render mode, fog, music scale)
+| Layer | What it uses |
+|---|---|
+| **3D rendering** | [three.js](https://threejs.org/) r128 on WebGL — low-poly meshes, fog, per-style lighting and materials |
+| **Post-processing** | Render-to-texture pass for pixelation, palette and outline looks, plus an adaptive-resolution controller |
+| **Audio** | Web Audio API — every note, drum and effect is synthesised live (oscillators, noise, filters); **zero audio files** |
+| **Game code** | Plain vanilla JavaScript in one self-contained HTML file, no framework, no bundler |
+| **UI / HUD** | HTML + CSS overlays, canvas-drawn loading screen, CSS-animated cutscene captions |
+| **Input** | Pointer events (mouse + touch), keyboard, Gamepad API |
+| **Storage** | `localStorage` for best scores and the endings you have unlocked |
+| **Trailer** | Frame-exact capture of the real game in a headless browser, encoded to video, with a hand-built soundtrack and sound effects |
+
+## 🛠️ How it was built
+
+Aurora Courier was designed, written, tested and promoted entirely by **Claude Sonnet 5.5**, working step by step with the repo owner's directions. Here is how it came together.
+
+### 1. The idea
+The brief was a calm, beautiful endless flyer: *carry glowing lanterns across the northern sky*, where gold rings are portals to new art dimensions. Two rules shaped everything: **one file, no downloads** and **it must run on any device**.
+
+### 2. The core game loop
+- A small ship flies forward along the Z axis; the world (rocks, orbs, rings) streams toward the camera from a **pooled set of objects**, so nothing is created or destroyed during play.
+- Steering maps the pointer, keys, touch or stick to a target X/Y position that the ship eases toward.
+- Collision is simple distance checks; rocks cost a heart (lantern), orbs give score and combo, rings give a bonus, heal a heart and trigger a dimension jump.
+- Speed rises with distance (about 16 → 32 units/s in Story mode), and the sky changes through sectors (night aurora → ember dawn) as you approach the village.
+
+### 3. The 473 art styles
+- Every style is **data, not code**: a compact definition with sky colours, fog density, light colours, object palette, render mode (solid, wireframe, additive glow, flat shaded…), pixel size, and a music scale and tempo.
+- A handful of hand-tuned base looks (pixel art, chalkboard, glow sketch, retro 3D…) were written first, then grouped into families — art movements, world folk and print traditions, game and screen looks, materials and crafts — and expanded with generator functions to reach **473 distinct styles**.
+- `applyStyle()` swaps all of it in one call: scene background, fog, lights, material set, post-processing, and the music. A ring pass picks the next style, so no two flights are the same.
+- A test pass loaded **every style**, applied it, ran frames, and checked for errors — the final build audited with **0 errors**.
+
+### 4. Procedural music and sound
+- Instead of audio files, a tiny synth builds music from the style's scale and BPM: pads, bass, plucked arpeggios and a soft beat.
+- Pickups, ring passes, hits and cutscene stings are short synthesised tones, so the sound also changes with each dimension.
+
+### 5. Story, cutscenes and endings
+- A scripted camera system moves the camera between **shots** (positions, look-at targets, field of view) with captions, for the intro, the first gate, the halfway point and the endings.
+- Endings are decided in one place: reach the village → *Dawn Delivery*; reach it without a hit → *Flawless Dawn*; lose all hearts → *Lost in the Dark*; Endless mode → *The Endless Road*. Unlocked endings are stored locally.
+
+### 6. Performance on every device
+- Pixel ratio is capped, an **adaptive quality** controller lowers or raises render resolution from the measured frame time, and heavy effects are skipped on weak GPUs.
+- A themed **loading screen** (aurora, parallax mountains, a lantern that fills as the engine loads) works on phones, tablets and desktops, with a clear error message if the engine can't be fetched.
+
+### 7. Testing
+Automated runs in a headless browser flew both modes, forced ring passes, triggered every cutscene, and checked the console for errors; screenshots of every ending and every one of the 473 styles were reviewed.
+
+### 8. The trailer
+- The game was **filmed from itself**: a virtual clock makes every frame deterministic, so slow-motion, freezes and exact cuts are possible.
+- Each frame is captured and encoded to video; effects such as a glowing ring, light leaks, particle bursts, hand-drawn underline marks and a cascade of physics-driven lanterns were layered on top as an overlay.
+- The soundtrack and sound effects were synthesised and pinned to a frame-by-frame table (riser into the ring, impact on the pass, accelerating ticks in the fast montage, a beat of silence before the final hit), then mastered to streaming loudness.
+
+### 9. This page
+All 473 gallery images were captured automatically from the running game, one per style, with the same ship, rocks, ring and orbs so they can be compared.
 
 ## 📁 Repository layout
 
