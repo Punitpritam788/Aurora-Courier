@@ -491,7 +491,7 @@ The whole project, including the 473 art styles, was built in conversation with 
 4. *"Audit every style in a headless browser, then merge look-alikes."*
 5. *"Generate all music and sound with Web Audio, tuned by style."*
 6. *"Add cutscenes, four endings, a cool loading screen, adaptive quality and a style picker."*
-7. *"Test everything, film a trailer from the real game, write the README.""*
+7. *"Test everything, film a trailer from the real game, write the README."*
 
 👉 **Copy-paste prompts for every step, plus tips for staying inside the free limit: [docs/PROMPTS.md](docs/PROMPTS.md)** (detailed, step-by-step prompts to build the HTML)
 
