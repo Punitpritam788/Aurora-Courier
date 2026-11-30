@@ -358,6 +358,8 @@ The whole project, including the 473 art styles, was built in conversation with 
 
 👉 **Copy-paste prompts for every step, plus tips for staying inside the free limit: [docs/PROMPTS.md](docs/PROMPTS.md)** (detailed, step-by-step prompts to build the HTML)
 
+🎨 **A prompt for every one of the 473 art styles, to recreate a look in your own project: [docs/prompts](docs/prompts/README.md)**
+
 <p align="center"><img src="media/divider.svg" width="100%" alt=""></p>
 
 ## 🏗️ HTML architecture
@@ -496,6 +498,7 @@ All 473 gallery images were captured automatically from the running game, one pe
 ├── Aurora_Courier.html         # the same game, original filename
 ├── docs/
 │   ├── PROMPTS.md              # detailed prompts to build the HTML
+│   └── prompts/                # one prompt per art style (473)
 │   └── STYLES.md               # all 473 art styles (gallery)
 ├── media/                      # trailer, thumbnails, preview GIF, screenshots
 │   └── styles/                 # one screenshot per art style
