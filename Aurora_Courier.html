@@ -975,8 +975,11 @@ olMat.color.setHex(s.olc||0x111111);if(curM)Object.values(curM).forEach(m=>m.dis
 {const lbg=Lm(new THREE.Color(s.bot).lerp(new THREE.Color(s.fog),.5)),lt=lbg>.6;hemi.intensity=Math.min(s.hi==null?.9:s.hi,lt?.95:9);sun.intensity=Math.min(s.si==null?.9:s.si,lt?.6:9)}hemi.groundColor.setHex(s.hg||0x2a1040);
 R.toneMapping=s.tm?THREE.ACESFilmicToneMapping:THREE.NoToneMapping;R.toneMappingExposure=1.15;sky.material.needsUpdate=true;
 {const pr=s.px>1?1/s.px:Math.min(devicePixelRatio||1,MOB?1.5:s.dz&&(s.dz.m>=6)?1.5:2)*QS;if(Math.abs(pr-R.getPixelRatio())>.01){R.setPixelRatio(pr);resize()}}
-stars.visible=false;{const nx=ST[(ST.indexOf(s)+1+Math.floor(Math.random()*(ST.length-1)))%ST.length];nextId=nx.id;nextN=nx.n;discMat.color.setHex(nx.c.o);discMat.map=(s.dz&&s.dz.m===10)?spiralTex():null;discMat.opacity=(s.dz&&s.dz.m===10)?.9:.28;discMat.needsUpdate=true;rings.forEach(o=>{if(!o.m.userData.d){const q=new THREE.Mesh(discG,discMat);o.m.add(q);o.m.userData.d=q}})}auroras.forEach(a=>a.visible=false);dust.material.color.setHex(s.d);scene.fog.density=s.fd;
+stars.visible=false;{const nx=ST[(ST.indexOf(s)+1+Math.floor(Math.random()*(ST.length-1)))%ST.length];nextId=nx.id;nextN=nx.n;schedulePre(nx);discMat.color.setHex(nx.c.o);discMat.map=(s.dz&&s.dz.m===10)?spiralTex():null;discMat.opacity=(s.dz&&s.dz.m===10)?.9:.28;discMat.needsUpdate=true;rings.forEach(o=>{if(!o.m.userData.d){const q=new THREE.Mesh(discG,discMat);o.m.add(q);o.m.userData.d=q}})}auroras.forEach(a=>a.visible=false);dust.material.color.setHex(s.d);scene.fog.density=s.fd;
 const cs=S.sector;S.sector=-1;sector(cs<0?0:cs);$('note').classList.add('hide')}
+// pre-compile the next ring's shaders while the player is still flying, so the portal jump does not hitch
+let preM=null,preT=0;
+function schedulePre(nx){clearTimeout(preT);preT=setTimeout(()=>{const run=()=>{try{if(preM){preM.forEach(m=>m.dispose());preM=null}if(!nx||nx.id!==nextId)return;const ms=[],grp=[],tm=R.toneMapping;for(const r of'harogp'){const m=mk(nx,r);ms.push(m);const q=new THREE.Mesh(og,m);q.frustumCulled=false;grp.push(q);scene.add(q)}R.toneMapping=nx.tm?THREE.ACESFilmicToneMapping:THREE.NoToneMapping;R.compile(scene,cam);R.toneMapping=tm;grp.forEach(q=>scene.remove(q));preM=ms}catch(e){}};if(window.requestIdleCallback)requestIdleCallback(run,{timeout:2000});else run()},2500)}
 function nextStyle(){baseId=ST[(ST.indexOf(cur)+1)%ST.length].id;applyStyle(baseId);toast(cur.n)}
 // ---------- 50 Odisha art styles (generated from a compact table) ----------
 {const OD=[
